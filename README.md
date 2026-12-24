@@ -12,6 +12,7 @@ Support pages and privacy policies for my apps.
 | **CoverCast** — Now Playing для винила / for vinyl. iPhone, iPad, Apple TV, Android TV | [О приложении / About](https://cattivole.github.io/covercast/) · [Поддержка / Support](https://cattivole.github.io/covercast/support.html) · [Политика / Privacy](https://cattivole.github.io/covercast/privacy.html) · [Политика Apple TV / Apple TV privacy](https://cattivole.github.io/covercast/privacy-tv.html) |
 | **Learn Notes** («Учить Ноты») — ноты на стане, пианино, слух и гитара / reading music: staff, piano, ear and guitar. iPhone, iPad | [О приложении / About](https://cattivole.github.io/learnnotes/) · [Поддержка / Support](https://cattivole.github.io/learnnotes/support.html) · [Политика / Privacy](https://cattivole.github.io/learnnotes/privacy.html) |
 | **Фото Логгер / Film Photo Logger** — журнал плёночной съёмки и таймер проявки / a film shooting log and development timer. iPhone, iPad | [О приложении / About](https://cattivole.github.io/photologger/) · [Поддержка / Support](https://cattivole.github.io/photologger/support.html) · [Политика / Privacy](https://cattivole.github.io/photologger/privacy.html) |
+| **Plexis** (Plexis Graph) — граф связей сети и угроз / a link graph of networks and threats. iPhone, Mac | [О приложении / About](https://cattivole.github.io/plexis/) · [Поддержка / Support](https://cattivole.github.io/plexis/support.html) · [Политика / Privacy](https://cattivole.github.io/plexis/privacy.html) |
 | **Probe Lab** — карманная лаборатория цифровой безопасности / a pocket digital-security lab. iPhone | [Поддержка / Support](https://cattivole.github.io/probelab/) · [Политика / Privacy](https://cattivole.github.io/probelab/privacy.html) |
 | **Veilix** — секреты внутри обычных фотографий / secrets inside ordinary photos. iPhone, iPad, Android ([исходный код / source](https://github.com/CattivoLe/Veilix)) | [О приложении / About](https://cattivole.github.io/veilix/) · [Поддержка / Support](https://cattivole.github.io/veilix/support.html) · [Политика / Privacy](https://cattivole.github.io/veilix/privacy.html) |
 | **VideoHub Control** — пульт для Blackmagic Videohub и AJA KUMO / a remote for Blackmagic Videohub and AJA KUMO routers. iPhone, iPad | [О приложении / About](https://cattivole.github.io/videohubcontrol/) · [Поддержка / Support](https://cattivole.github.io/videohubcontrol/support.html) · [Политика / Privacy](https://cattivole.github.io/videohubcontrol/privacy.html) |
@@ -70,6 +71,12 @@ Veilix questions go to [its own repository](https://github.com/CattivoLe/Veilix/
 │   ├── page.css          оранжевый акцент (#c25400 / #ff9f0a) поверх ../style.css
 │   ├── icon.png
 │   └── img/              скриншоты из ScreenShots/6.5 {RUS,ENG} репозитория PhotoLogger, свой язык в каждом разделе
+├── plexis/
+│   ├── index.html        о приложении      → Marketing URL
+│   ├── support.html      поддержка         → Support URL (и ссылка в «О приложении»)
+│   ├── privacy.html      политика          → Privacy Policy URL (и ссылка в «О приложении»)
+│   ├── page.css          фиолетовый акцент (#5b3fd6 / #a08bff) поверх ../style.css
+│   └── icon.png
 ├── probelab/
 │   ├── index.html        поддержка         → Support URL
 │   ├── privacy.html      политика          → Privacy Policy URL

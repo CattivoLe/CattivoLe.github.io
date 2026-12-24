@@ -1,0 +1,142 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Plexis — политика конфиденциальности</title>
+<meta name="description" content="Plexis не собирает данные: что хранится в документах и на устройстве и к каким сервисам приложение обращается по вашей команде.">
+<link rel="stylesheet" href="../style.css">
+<link rel="stylesheet" href="page.css">
+<link rel="icon" href="icon.png">
+</head>
+<body>
+<main>
+<header class="top">
+  <a class="brand" href="./"><img src="icon.png" alt="">Plexis</a>
+  <nav class="lang"><a href="#ru" aria-current="true">RU</a><a href="#en">EN</a></nav>
+</header>
+
+<section id="ru" lang="ru">
+<h1>Политика конфиденциальности</h1>
+<p class="lead">Коротко: разработчик Plexis не получает о вас никаких данных. Расследования хранятся там, куда вы их положили, а запросы идут с вашего устройства прямо к выбранным вами сервисам.</p>
+<p class="muted">Действует с 24 декабря 2026 года. Относится к приложению Plexis (в App Store — Plexis Graph) для iPhone и Mac.</p>
+
+<h2>Чего мы не делаем</h2>
+<ul>
+  <li>Не собираем данные: у Plexis нет своих серверов, учётных записей, аналитики и отчётов о работе.</li>
+  <li>Нет рекламы и отслеживания между приложениями и сайтами.</li>
+  <li>Ничего не продаём и не передаём.</li>
+</ul>
+
+<h2>Расследования</h2>
+<p>Расследование — документ, который лежит там, куда вы его сохранили: на устройстве или, если вы так выбрали, в iCloud Drive. Граф, теги, заметки, журнал запусков и тексты ассистента хранятся внутри документа и уходят вместе с ним, когда вы его отправляете. Приложение не шифрует документ отдельным паролем.</p>
+
+<h2>Ключи API</h2>
+<p>Ключи хранятся в связке ключей и, если у вас включена «Связка ключей iCloud», появляются на других ваших устройствах. Каждый ключ уходит только к своему сервису. В документы и экспорт ключи не попадают.</p>
+
+<h2>Трансформы и сторонние сервисы</h2>
+<p>Трансформ отправляет значение сущности — домен, IP-адрес, URL, хэш — сервису, который в нём назван. Запрос идёт прямо с вашего устройства, и только когда вы запустили трансформ или машину либо когда приложение проверяет ваш ключ: при сохранении, по кнопке и на экране ключей, если ключ пришёл с другого устройства. Как и при открытии любого сайта, сервис видит ваш IP-адрес и обрабатывает запрос по своим правилам. Ответы ненадолго сохраняются в кэше на устройстве, его можно очистить.</p>
+<table>
+  <tr><th>Сервис</th><th>Когда и что видит</th></tr>
+  <tr><td><a href="https://developers.cloudflare.com/1.1.1.1/privacy/public-dns-resolver/">Cloudflare (cloudflare-dns.com)</a></td><td>Трансформы DNS и почтовой безопасности: имя домена или IP-адрес, о котором спрашивают. Запасной вариант — Google.</td></tr>
+  <tr><td><a href="https://developers.google.com/speed/public-dns/privacy">Google Public DNS (dns.google)</a></td><td>То же, если Cloudflare не ответил.</td></tr>
+  <tr><td><a href="https://sslmate.com/policies/privacy">Cert Spotter (api.certspotter.com)</a></td><td>Поддомены и сертификаты: домен.</td></tr>
+  <tr><td><a href="https://www.iana.org/about">IANA и реестры (RDAP)</a></td><td>Регистрация домена или IP: домен или адрес. Отвечает сервер реестра этой зоны или региона.</td></tr>
+  <tr><td><a href="https://www.ripe.net/about-us/legal/ripe-ncc-privacy-statement/">RIPEstat (stat.ripe.net)</a></td><td>Сеть и AS: IP-адрес или номер AS.</td></tr>
+  <tr><td><a href="https://account.shodan.io/privacy">Shodan, Shodan InternetDB</a></td><td>Открытые порты и сервисы: IP-адрес; для Shodan — и ваш ключ.</td></tr>
+  <tr><td><a href="https://www.recordedfuture.com/legal/privacy-policy">SecurityTrails</a></td><td>История DNS: домен и ваш ключ.</td></tr>
+  <tr><td><a href="https://cloud.google.com/terms/secops/privacy-notice">VirusTotal</a></td><td>Отчёты: домен, IP, URL или хэш и ваш ключ. Сами файлы не отправляются.</td></tr>
+  <tr><td><a href="https://www.abuseipdb.com/privacy">AbuseIPDB</a></td><td>Жалобы: IP-адрес и ваш ключ.</td></tr>
+  <tr><td><a href="https://www.greynoise.io/privacy">GreyNoise</a></td><td>Проверка сканеров: IP-адрес и ваш ключ, если он есть.</td></tr>
+  <tr><td><a href="https://abuse.ch/privacy-policy/">abuse.ch (URLhaus, ThreatFox)</a></td><td>Вредоносные URL и индикаторы: домен, IP, URL или хэш и ваш ключ.</td></tr>
+  <tr><td><a href="https://huggingface.co/privacy">Hugging Face</a></td><td>Загрузка модели ассистента (2,1 ГБ), только когда вы нажмёте «Скачать».</td></tr>
+  <tr><td><a href="https://search.brave.com/help/privacy-policy">Brave Search</a>, <a href="https://www.tavily.com/privacy">Tavily</a>, <a href="https://exa.ai/privacy-policy">Exa</a>, <a href="https://www.firecrawl.dev/privacy-policy">Firecrawl</a>, <a href="https://you.com/privacy">You.com</a>, <a href="https://serper.dev/privacy">Serper</a></td><td>Только при включённом веб-поиске, один выбранный вами сервис: текст запроса и ваш ключ.</td></tr>
+</table>
+
+<h2>Ассистент</h2>
+<ul>
+  <li>Тексты пишет языковая модель на самом устройстве. Содержимое расследования для этого никуда не отправляется.</li>
+  <li>Модель скачивается с Hugging Face, только когда вы нажмёте «Скачать». Hugging Face видит ваш IP-адрес.</li>
+  <li>Веб-поиск выключен, пока вы сами его не включите, не выберете сервис и не введёте свой ключ. Точный текст каждого запроса показывается до отправки, и без вашего подтверждения он не уходит. Частные адреса, внутренние имена, заметки и теги в запрос не попадают.</li>
+</ul>
+
+<h2>Чужие данные</h2>
+<p>Plexis ищет сведения об инфраструктуре, а не о людях: контакты владельцев доменов из регистрационных записей приложение не извлекает. За то, что вы сами добавляете в расследование, отвечаете вы.</p>
+
+<h2>Удаление</h2>
+<p>Удалите документ, и вместе с ним исчезнет всё, что в нём было. Ключи удаляются на экране ключей, модель — в настройках ассистента. Система может сохранить ключи в связке и после удаления приложения, поэтому сначала удалите их в Plexis.</p>
+
+<h2>Дети</h2>
+<p>Приложение не предназначено для детей и не собирает данные ни о ком, включая детей.</p>
+
+<h2>Изменения</h2>
+<p>Если политика изменится, новая версия появится на этой странице с новой датой.</p>
+
+<h2>Связь</h2>
+<p>Вопросы о приватности можно задать на <a href="support.html">странице поддержки</a>.</p>
+</section>
+
+<section id="en" lang="en">
+<h1>Privacy Policy</h1>
+<p class="lead">In short: the developer of Plexis receives no data about you. Investigations stay where you put them, and requests go from your device straight to the services you chose.</p>
+<p class="muted">Effective December 24, 2026. Covers the Plexis app (Plexis Graph on the App Store) for iPhone and Mac.</p>
+
+<h2>What we don't do</h2>
+<ul>
+  <li>We collect no data: Plexis has no servers of its own, no accounts, no analytics and no usage reports.</li>
+  <li>No advertising and no tracking across apps and websites.</li>
+  <li>Nothing is sold or shared.</li>
+</ul>
+
+<h2>Investigations</h2>
+<p>An investigation is a document kept where you saved it: on the device or, if you chose so, in iCloud Drive. The graph, tags, notes, the journal of runs and the assistant's texts are inside the document and go with it when you send it. The app does not encrypt the document with a password of its own.</p>
+
+<h2>API keys</h2>
+<p>Keys are kept in the Keychain and, if iCloud Keychain is on, appear on your other devices. Each key goes only to its own service. Keys are never part of documents or exports.</p>
+
+<h2>Transforms and third-party services</h2>
+<p>A transform sends the value of an entity — a domain, an IP address, a URL, a hash — to the service it names. The request goes straight from your device, and only when you run a transform or a machine, or when the app checks your key: on saving, at your tap, and on the key screen if the key came from another device. As with opening any website, the service sees your IP address and handles the request under its own policy. Answers are kept for a while in a cache on the device, which you can clear.</p>
+<table>
+  <tr><th>Service</th><th>When, and what it sees</th></tr>
+  <tr><td><a href="https://developers.cloudflare.com/1.1.1.1/privacy/public-dns-resolver/">Cloudflare (cloudflare-dns.com)</a></td><td>DNS and mail security transforms: the domain name or IP address being asked about. Google is the fallback.</td></tr>
+  <tr><td><a href="https://developers.google.com/speed/public-dns/privacy">Google Public DNS (dns.google)</a></td><td>The same, when Cloudflare does not answer.</td></tr>
+  <tr><td><a href="https://sslmate.com/policies/privacy">Cert Spotter (api.certspotter.com)</a></td><td>Subdomains and certificates: the domain.</td></tr>
+  <tr><td><a href="https://www.iana.org/about">IANA and registries (RDAP)</a></td><td>Domain or IP registration: the domain or address. The registry server of that zone or region answers.</td></tr>
+  <tr><td><a href="https://www.ripe.net/about-us/legal/ripe-ncc-privacy-statement/">RIPEstat (stat.ripe.net)</a></td><td>Network and AS: the IP address or AS number.</td></tr>
+  <tr><td><a href="https://account.shodan.io/privacy">Shodan, Shodan InternetDB</a></td><td>Open ports and services: the IP address; for Shodan, your key too.</td></tr>
+  <tr><td><a href="https://www.recordedfuture.com/legal/privacy-policy">SecurityTrails</a></td><td>DNS history: the domain and your key.</td></tr>
+  <tr><td><a href="https://cloud.google.com/terms/secops/privacy-notice">VirusTotal</a></td><td>Reports: the domain, IP, URL or hash and your key. Files themselves are never sent.</td></tr>
+  <tr><td><a href="https://www.abuseipdb.com/privacy">AbuseIPDB</a></td><td>Reports: the IP address and your key.</td></tr>
+  <tr><td><a href="https://www.greynoise.io/privacy">GreyNoise</a></td><td>Scanner check: the IP address and your key, if you have one.</td></tr>
+  <tr><td><a href="https://abuse.ch/privacy-policy/">abuse.ch (URLhaus, ThreatFox)</a></td><td>Malware URLs and indicators: the domain, IP, URL or hash and your key.</td></tr>
+  <tr><td><a href="https://huggingface.co/privacy">Hugging Face</a></td><td>Download of the assistant's model (2.1 GB), only when you tap Download.</td></tr>
+  <tr><td><a href="https://search.brave.com/help/privacy-policy">Brave Search</a>, <a href="https://www.tavily.com/privacy">Tavily</a>, <a href="https://exa.ai/privacy-policy">Exa</a>, <a href="https://www.firecrawl.dev/privacy-policy">Firecrawl</a>, <a href="https://you.com/privacy">You.com</a>, <a href="https://serper.dev/privacy">Serper</a></td><td>Only with web search on, the one service you pick: the query and your key.</td></tr>
+</table>
+
+<h2>Assistant</h2>
+<ul>
+  <li>Texts are written by a language model on the device itself. The content of an investigation is sent nowhere for that.</li>
+  <li>The model is downloaded from Hugging Face only when you tap Download. Hugging Face sees your IP address.</li>
+  <li>Web search is off until you turn it on, pick a service and enter your own key. The exact text of each query is shown before it goes, and nothing is sent without your confirmation. Private addresses, internal names, notes and tags never get into a query.</li>
+</ul>
+
+<h2>Other people's data</h2>
+<p>Plexis looks up infrastructure, not people: it does not extract the contacts of domain owners from registration records. You are responsible for what you add to an investigation yourself.</p>
+
+<h2>Deleting</h2>
+<p>Delete the document and everything in it is gone. Keys are removed on the key screen, the model in the assistant's settings. The system may keep keys in the Keychain after the app is deleted, so remove them in Plexis first.</p>
+
+<h2>Children</h2>
+<p>The app is not directed at children and collects no data about anyone, children included.</p>
+
+<h2>Changes</h2>
+<p>If this policy changes, the new version will appear on this page with a new date.</p>
+
+<h2>Contact</h2>
+<p>Privacy questions are welcome on the <a href="support.html#en">support page</a>.</p>
+</section>
+
+<footer>Plexis · <a href="support.html">Поддержка / Support</a></footer>
+</main>
+</body>
+</html>

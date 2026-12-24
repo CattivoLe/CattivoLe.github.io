@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Plexis — поддержка</title>
+<meta name="description" content="Plexis для iPhone и Mac: ключи API, трансформы без ответа, модель ассистента, документы в iCloud Drive.">
+<link rel="stylesheet" href="../style.css">
+<link rel="stylesheet" href="page.css">
+<link rel="icon" href="icon.png">
+</head>
+<body>
+<main>
+<header class="top">
+  <a class="brand" href="./"><img src="icon.png" alt="">Plexis</a>
+  <nav class="lang"><a href="#ru" aria-current="true">RU</a><a href="#en">EN</a></nav>
+</header>
+
+<section id="ru" lang="ru">
+<h1>Поддержка</h1>
+<p class="lead">Plexis для iPhone и Mac: трансформы, ключи, ассистент и документы.</p>
+
+<p>Нашли ошибку или есть вопрос — создайте обращение в <a href="https://github.com/CattivoLe/CattivoLe.github.io/issues?q=%5BPlexis%5D">GitHub Issues</a>. Напишите модель устройства, версию системы, версию приложения («О приложении Plexis») и что происходило. Обращения видны всем: не прикладывайте к ним расследования и ключи API.</p>
+<ul class="links">
+  <li><a href="https://github.com/CattivoLe/CattivoLe.github.io/issues/new?title=%5BPlexis%5D%20">Сообщить о проблеме</a></li>
+  <li><a href="privacy.html">Политика конфиденциальности</a></li>
+  <li><a href="./">О приложении</a></li>
+</ul>
+
+<h2>Трансформы</h2>
+<p><strong>С чего начать.</strong><br>Создайте расследование, добавьте домен и запустите в его карточке «DNS-записи» или машину «Инфраструктура домена». Ключи для этого не нужны.</p>
+<p><strong>Трансформ просит ключ.</strong><br>VirusTotal, AbuseIPDB, abuse.ch, Shodan и SecurityTrails отвечают только с ключом. Его выдаёт сам сервис: ссылка есть на экране ключей. На iPhone это «Ключи API…» в меню «…» документа, на Mac — настройки (⌘,).</p>
+<p><strong>Трансформ завершился ошибкой или ничего не нашёл.</strong><br>Причина записана в «Запусках трансформов», там же можно повторить запуск. Публичные источники бывают перегружены или ограничивают число запросов: попробуйте через несколько минут.</p>
+<p><strong>Ключ Shodan принят, а данных нет.</strong><br>Бесплатный тариф Shodan не даёт доступа к данным через API. «Открытые порты и CVE (InternetDB)» работают без ключа.</p>
+
+<h2>Ассистент</h2>
+<p><strong>Модель не загружается.</strong><br>Ей нужно около 6 ГБ памяти и 2,1 ГБ места. На iPhone она по умолчанию скачивается только по Wi-Fi. Без модели находки и кнопки в карточке ассистента работают.</p>
+<p><strong>Как удалить модель.</strong><br>Настройки ассистента → «Удалить модель».</p>
+
+<h2>Документы</h2>
+<p><strong>Как открыть расследование на другом устройстве.</strong><br>Храните файл в iCloud Drive и войдите на обоих устройствах в один Apple ID. Ключи API приходят через «Связку ключей iCloud», модель ассистента каждое устройство скачивает само.</p>
+<p><strong>Приложение спрашивает, какую версию оставить.</strong><br>Документ изменили на двух устройствах, пока одно было без сети. Выберите версию или сохраните свою копией.</p>
+</section>
+
+<section id="en" lang="en">
+<h1>Support</h1>
+<p class="lead">Plexis for iPhone and Mac: transforms, keys, the assistant and documents.</p>
+
+<p>Found a bug or have a question — open an issue on <a href="https://github.com/CattivoLe/CattivoLe.github.io/issues?q=%5BPlexis%5D">GitHub Issues</a>. Include your device model, the system version, the app version (About Plexis) and what happened. Issues are public: don't attach investigations or API keys.</p>
+<ul class="links">
+  <li><a href="https://github.com/CattivoLe/CattivoLe.github.io/issues/new?title=%5BPlexis%5D%20">Report a problem</a></li>
+  <li><a href="privacy.html#en">Privacy Policy</a></li>
+  <li><a href="./#en">About the app</a></li>
+</ul>
+
+<h2>Transforms</h2>
+<p><strong>Where to start.</strong><br>Create an investigation, add a domain and run DNS Records or the Domain Infrastructure machine in its card. No key is needed for that.</p>
+<p><strong>A transform asks for a key.</strong><br>VirusTotal, AbuseIPDB, abuse.ch, Shodan and SecurityTrails answer only with a key. The service itself issues it: the link is on the key screen. On iPhone that is API Keys… in the document's … menu, on the Mac it is Settings (⌘,).</p>
+<p><strong>A transform failed or found nothing.</strong><br>The reason is in Transform Runs, where you can also run it again. Public sources are sometimes overloaded or limit the number of requests: try again in a few minutes.</p>
+<p><strong>My Shodan key is accepted but gives no data.</strong><br>Shodan's free plan has no access to the data over the API. Open Ports and CVEs (InternetDB) works without a key.</p>
+
+<h2>Assistant</h2>
+<p><strong>The model doesn't load.</strong><br>It needs about 6 GB of memory and 2.1 GB of space. On iPhone it downloads only over Wi-Fi by default. Without the model, the findings and buttons of the assistant's card still work.</p>
+<p><strong>How to delete the model.</strong><br>The assistant's settings → Delete Model.</p>
+
+<h2>Documents</h2>
+<p><strong>Opening an investigation on another device.</strong><br>Keep the file in iCloud Drive and sign in to the same Apple ID on both devices. API keys arrive through iCloud Keychain; each device downloads the assistant's model itself.</p>
+<p><strong>The app asks which version to keep.</strong><br>The document was changed on two devices while one was offline. Pick a version or save yours as a copy.</p>
+</section>
+
+<footer>Plexis · <a href="./">О приложении / About</a></footer>
+</main>
+</body>
+</html>
