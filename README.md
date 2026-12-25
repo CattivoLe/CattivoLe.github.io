@@ -14,6 +14,7 @@ Support pages and privacy policies for my apps.
 | **Фото Логгер / Film Photo Logger** — журнал плёночной съёмки и таймер проявки / a film shooting log and development timer. iPhone, iPad | [О приложении / About](https://cattivole.github.io/photologger/) · [Поддержка / Support](https://cattivole.github.io/photologger/support.html) · [Политика / Privacy](https://cattivole.github.io/photologger/privacy.html) |
 | **Plexis** (Plexis Graph) — граф связей сети и угроз / a link graph of networks and threats. iPhone, Mac | [О приложении / About](https://cattivole.github.io/plexis/) · [Поддержка / Support](https://cattivole.github.io/plexis/support.html) · [Политика / Privacy](https://cattivole.github.io/plexis/privacy.html) |
 | **Probe Lab** — карманная лаборатория цифровой безопасности / a pocket digital-security lab. iPhone | [Поддержка / Support](https://cattivole.github.io/probelab/) · [Политика / Privacy](https://cattivole.github.io/probelab/privacy.html) |
+| **Spectra** — проверка сети, Bluetooth и ссылок; до версии 2.0 Probe Lab / network, Bluetooth and link checks; Probe Lab until version 2.0. iPhone ([исходный код / source](https://github.com/CattivoLe/Spectra)) | [Поддержка / Support](https://cattivole.github.io/spectra/) · [Политика / Privacy](https://cattivole.github.io/spectra/privacy.html) |
 | **Veilix** — секреты внутри обычных фотографий / secrets inside ordinary photos. iPhone, iPad, Android ([исходный код / source](https://github.com/CattivoLe/Veilix)) | [О приложении / About](https://cattivole.github.io/veilix/) · [Поддержка / Support](https://cattivole.github.io/veilix/support.html) · [Политика / Privacy](https://cattivole.github.io/veilix/privacy.html) |
 | **VideoHub Control** — пульт для Blackmagic Videohub и AJA KUMO / a remote for Blackmagic Videohub and AJA KUMO routers. iPhone, iPad | [О приложении / About](https://cattivole.github.io/videohubcontrol/) · [Поддержка / Support](https://cattivole.github.io/videohubcontrol/support.html) · [Политика / Privacy](https://cattivole.github.io/videohubcontrol/privacy.html) |
 
@@ -21,12 +22,12 @@ Support pages and privacy policies for my apps.
 
 Создайте обращение в [Issues](https://github.com/CattivoLe/CattivoLe.github.io/issues/new)
 и укажите приложение в заголовке: `[ATEM Control] …`, `[ATEM Tally] …`,
-`[CoverCast] …`, `[Film Photo Logger] …`, `[Learn Notes] …`, `[Probe Lab] …` или `[VideoHub Control] …`.
+`[CoverCast] …`, `[Film Photo Logger] …`, `[Learn Notes] …`, `[Spectra] …` или `[VideoHub Control] …`.
 Вопросы по Veilix — в [его репозитории](https://github.com/CattivoLe/Veilix/issues).
 Напишите модель устройства, версию системы и что происходило.
 
 Open an [issue](https://github.com/CattivoLe/CattivoLe.github.io/issues/new) with
-the app's name in the title — `[CoverCast] …`, `[Film Photo Logger] …`, `[Learn Notes] …`, `[Probe Lab] …` or
+the app's name in the title — `[CoverCast] …`, `[Film Photo Logger] …`, `[Learn Notes] …`, `[Spectra] …` or
 `[VideoHub Control] …` — and include
 your device model, system version and what happened.
 Veilix questions go to [its own repository](https://github.com/CattivoLe/Veilix/issues).
@@ -78,10 +79,16 @@ Veilix questions go to [its own repository](https://github.com/CattivoLe/Veilix/
 │   ├── privacy.html      политика          → Privacy Policy URL (и ссылка в «О приложении»)
 │   ├── page.css          фиолетовый акцент (#5b3fd6 / #a08bff) поверх ../style.css
 │   └── icon.png
-├── probelab/
+├── probelab/             прежнее имя Spectra: на эти адреса ссылаются версии до 2.0
 │   ├── index.html        поддержка         → Support URL
 │   ├── privacy.html      политика          → Privacy Policy URL
 │   └── icon.png
+├── spectra/
+│   ├── index.html        о приложении и поддержка → Marketing URL и Support URL
+│   ├── privacy.html      политика          → Privacy Policy URL (и ссылка в «О Spectra»)
+│   ├── page.css          коралловый акцент (#c23a26 / #ff8069) поверх ../style.css
+│   ├── icon.png
+│   └── img/              скриншоты из ios/fastlane/screenshots репозитория Spectra
 ├── atemcontrol/
 │   ├── index.html        о приложении      → Marketing URL
 │   ├── support.html      поддержка         → Support URL
@@ -118,7 +125,7 @@ Veilix questions go to [its own repository](https://github.com/CattivoLe/Veilix/
 Страницы «О приложении» ссылаются на https://veilixlab.com/.
 
 Адреса вписаны в самих приложениях и в `fastlane/metadata/*/` их репозиториев
-(у Probe Lab ещё в `ProbeLab/Model/AppLinks.swift`). **Не переименовывайте файлы
+(у Spectra ещё в `ios/Editions/Store/AppLinks.swift`). **Не переименовывайте файлы
 и папки** — сломаются ссылки в App Store и Google Play.
 
 Политика Apple TV повторяет текст из поля Apple TV Privacy Policy в App Store

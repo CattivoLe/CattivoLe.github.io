@@ -1,0 +1,107 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Spectra: network and Bluetooth check for iPhone, support</title>
+<meta name="description" content="Spectra for iPhone: devices on your network and their open ports, Bluetooth tags nearby, phishing checks for links, connection diagnostics and an optional Wi-Fi sensor.">
+<link rel="stylesheet" href="../style.css">
+<link rel="stylesheet" href="page.css">
+<link rel="icon" href="icon.png">
+</head>
+<body>
+<main>
+<header class="top">
+  <a class="brand" href="./"><img src="icon.png" alt="">Spectra</a>
+  <nav class="lang"><a href="#en" aria-current="true">EN</a><a href="#ru">RU</a></nav>
+</header>
+
+<section id="en" lang="en">
+<div class="hero">
+  <img src="icon.png" alt="">
+  <div>
+    <h1>Spectra</h1>
+    <p>What is going on in your network and around you.</p>
+  </div>
+</div>
+<ul class="badges"><li>iPhone</li><li>iOS 18+</li><li>No account</li><li>Open source</li></ul>
+
+<p class="lead">Who is on your network and which ports they leave open, which Bluetooth tags stay near you, where a link really leads, and what is happening to your connection. Until version 2.0 the app was called Probe Lab: same app, same purchase, new name.</p>
+
+<div class="phones">
+  <img src="img/phone-network-en.jpg" alt="iPhone: the devices on a home network, four of them need attention" width="660" height="1434">
+  <img src="img/phone-link-en.jpg" alt="iPhone: a link marked suspicious with three reasons below" width="660" height="1434">
+  <img src="img/phone-wifi-en.jpg" alt="iPhone: Wi-Fi networks heard by a sensor board, by channel" width="660" height="1434">
+</div>
+
+<ul class="links">
+  <li><a href="https://veilixlab.com/en/spectra/">Page on veilixlab.com</a></li>
+  <li><a href="privacy.html#en">Privacy Policy</a></li>
+  <li><a href="https://github.com/CattivoLe/Spectra">Source code</a></li>
+</ul>
+
+<h2>Support</h2>
+<p>Found a bug or have a question? Open an issue on <a href="https://github.com/CattivoLe/CattivoLe.github.io/issues?q=%5BSpectra%5D">GitHub Issues</a>. Include your iPhone model, iOS version, the app version (any tab's menu → About Spectra) and the steps that led to the problem. Issues are public: leave out network names, addresses and keys.</p>
+<ul class="links">
+  <li><a href="https://github.com/CattivoLe/CattivoLe.github.io/issues/new?title=%5BSpectra%5D%20">Report a problem</a></li>
+</ul>
+
+<h2>Frequently asked</h2>
+<p><strong>What happened to Probe Lab?</strong><br>It became Spectra in version 2.0. The update keeps your history, device names and settings, and Probe Lab Pro is now Spectra Pro.</p>
+<p><strong>I bought the app before version 1.2. Do I have Pro?</strong><br>Yes, for good and at no extra cost. If it does not show, tap Restore purchases on the Spectra Pro screen (any tab's menu).</p>
+<p><strong>Do I need a sensor board?</strong><br>No. It is needed only for the list of Wi-Fi networks around you, because iOS does not give apps that list. Everything else works on the iPhone alone.</p>
+<p><strong>Which board fits, and how do I set it up?</strong><br>M5Stack Cardputer ADV, ESP32-C5, ESP32-S3 N8 or ESP32-WROOM-32. Connect it to a computer over USB and write the firmware from <a href="https://veilixlab.com/flash/">veilixlab.com/flash</a> in Chrome or Edge. Then in the app: LAN tab → menu → Wi‑Fi sensor… → Find sensor. Later updates go over Bluetooth.</p>
+<p><strong>Why are some MAC addresses missing?</strong><br>iOS does not let apps read the ARP table directly. Spectra learns addresses in other ways, but not always.</p>
+<p><strong>Why don't I see my AirTag?</strong><br>iOS withholds Apple's advertisement data from apps, so an AirTag looks like an unknown device. iOS itself warns you when an AirTag that is not yours travels with you. Spectra recognises Tile, Samsung SmartTag, Chipolo and Find My Device tags.</p>
+<p><strong>The LAN tab says "IPv6-only network".</strong><br>The network gave the iPhone no IPv4 address, and the device scan walks an IPv4 subnet. Connection, speed and link checks still work.</p>
+<p><strong>What does the assistant need?</strong><br>Spectra Pro and a model on the phone. Ministral takes 2.1 GB, downloads once and needs an iPhone with 6 GB of memory. On an iPhone with Apple Intelligence and iOS 26, Apple's built-in model can be used instead, with nothing to download. Without a model, summaries still show their findings.</p>
+<p><strong>Where does my data go?</strong><br>Not to the developer: results are kept on the iPhone. Which services see your IP address during checks is listed in the <a href="privacy.html#en">privacy policy</a>.</p>
+</section>
+
+<section id="ru" lang="ru">
+<div class="hero">
+  <img src="icon.png" alt="">
+  <div>
+    <h1>Spectra</h1>
+    <p>Что происходит в вашей сети и вокруг вас.</p>
+  </div>
+</div>
+<ul class="badges"><li>iPhone</li><li>iOS 18+</li><li>Без аккаунта</li><li>Открытый код</li></ul>
+
+<p class="lead">Кто есть в вашей сети и какие порты у них открыты, какие метки Bluetooth держатся рядом, куда на самом деле ведёт ссылка и что происходит с соединением. До версии 2.0 приложение называлось Probe Lab: приложение и покупка те же, имя новое.</p>
+
+<div class="phones">
+  <img src="img/phone-network-ru.jpg" alt="iPhone: устройства домашней сети, четыре требуют внимания" width="660" height="1434">
+  <img src="img/phone-link-ru.jpg" alt="iPhone: ссылка признана подозрительной, ниже три причины" width="660" height="1434">
+  <img src="img/phone-wifi-ru.jpg" alt="iPhone: сети Wi-Fi по каналам, их слышит плата-сенсор" width="660" height="1434">
+</div>
+
+<ul class="links">
+  <li><a href="https://veilixlab.com/ru/spectra/">Страница на veilixlab.com</a></li>
+  <li><a href="privacy.html#ru">Политика конфиденциальности</a></li>
+  <li><a href="https://github.com/CattivoLe/Spectra">Исходный код</a></li>
+</ul>
+
+<h2>Поддержка</h2>
+<p>Нашли ошибку или есть вопрос — создайте обращение в <a href="https://github.com/CattivoLe/CattivoLe.github.io/issues?q=%5BSpectra%5D">GitHub Issues</a>. Опишите модель iPhone, версию iOS, версию приложения (меню любой вкладки → «О Spectra») и шаги, которые привели к проблеме. Обращения видны всем: не указывайте в них имена сетей, адреса и ключи.</p>
+<ul class="links">
+  <li><a href="https://github.com/CattivoLe/CattivoLe.github.io/issues/new?title=%5BSpectra%5D%20">Сообщить о проблеме</a></li>
+</ul>
+
+<h2>Частые вопросы</h2>
+<p><strong>Куда делся Probe Lab?</strong><br>С версии 2.0 он называется Spectra. История, названия устройств и настройки после обновления остаются, а Probe Lab Pro теперь называется Spectra Pro.</p>
+<p><strong>Я купил приложение до версии 1.2. Что с Pro?</strong><br>Pro уже ваш, навсегда и без доплаты. Если он не включился, нажмите «Восстановить покупки» на экране Spectra Pro (меню любой вкладки).</p>
+<p><strong>Нужна ли плата-сенсор?</strong><br>Нет. Она нужна только для списка сетей Wi-Fi вокруг: iOS не даёт его приложениям. Всё остальное работает на одном iPhone.</p>
+<p><strong>Какая плата подойдёт и как её подготовить?</strong><br>M5Stack Cardputer ADV, ESP32-C5, ESP32-S3 N8 или ESP32-WROOM-32. Подключите плату к компьютеру по USB и запишите прошивку со страницы <a href="https://veilixlab.com/flash/">veilixlab.com/flash</a> в Chrome или Edge. Потом в приложении: вкладка LAN → меню → «Сенсор Wi‑Fi…» → «Найти сенсор». Следующие прошивки ставятся по Bluetooth.</p>
+<p><strong>Почему в сети не видны MAC-адреса некоторых устройств?</strong><br>iOS не даёт приложениям читать таблицу ARP напрямую. Spectra узнаёт адреса другими способами, но не всегда.</p>
+<p><strong>Почему не виден мой AirTag?</strong><br>iOS не отдаёт приложениям данные Apple из объявлений Bluetooth, поэтому AirTag выглядит как неизвестное устройство. О чужом AirTag, который перемещается вместе с вами, предупреждает сама iOS. Spectra распознаёт метки Tile, Samsung SmartTag, Chipolo и сети Find My Device.</p>
+<p><strong>Вкладка LAN пишет «Сеть только с IPv6».</strong><br>Сеть не выдала iPhone адрес IPv4, а поиск устройств перебирает IPv4-подсеть. Проверки соединения, скорости и ссылок при этом работают.</p>
+<p><strong>Что нужно ассистенту?</strong><br>Spectra Pro и модель на телефоне. Ministral занимает 2,1 ГБ, загружается один раз и требует iPhone с 6 ГБ памяти. На iPhone с Apple Intelligence и iOS 26 вместо неё может работать встроенная модель Apple, но русского языка она пока не поддерживает. Без модели сводки показывают выводы без пересказа.</p>
+<p><strong>Куда уходят мои данные?</strong><br>Разработчику — никуда: результаты хранятся на iPhone. Какие сервисы видят ваш IP-адрес во время проверок, написано в <a href="privacy.html#ru">политике</a>.</p>
+</section>
+
+<footer>© 2026 Spectra</footer>
+</main>
+<script src="../lang.js"></script>
+</body>
+</html>
