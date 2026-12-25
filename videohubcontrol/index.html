@@ -1,10 +1,10 @@
 <!doctype html>
-<html lang="ru">
+<html lang="en">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>VideoHub Control — пульт для Blackmagic Videohub и AJA KUMO</title>
-<meta name="description" content="VideoHub Control управляет видеоматрицами Blackmagic Design Videohub и AJA KUMO в локальной сети: рутинг, блокировка выходов, пресеты и живой статус каждой матрицы. Для iPhone и iPad.">
+<title>VideoHub Control: a remote for Blackmagic Videohub and AJA KUMO</title>
+<meta name="description" content="VideoHub Control drives Blackmagic Design Videohub and AJA KUMO routers on the local network: routing, output locks, presets and the live status of every router. For iPhone and iPad.">
 <link rel="stylesheet" href="../style.css">
 <link rel="stylesheet" href="page.css">
 <link rel="icon" href="icon.png">
@@ -13,60 +13,8 @@
 <main>
 <header class="top">
   <a class="brand" href="./"><img src="icon.png" alt="">VideoHub Control</a>
-  <nav class="lang"><a href="#ru" aria-current="true">RU</a><a href="#en">EN</a></nav>
+  <nav class="lang"><a href="#en" aria-current="true">EN</a><a href="#ru">RU</a></nav>
 </header>
-
-<section id="ru" lang="ru">
-<div class="hero">
-  <img src="icon.png" alt="">
-  <div>
-    <h1>VideoHub Control</h1>
-    <p>Пульт для матриц Blackmagic Videohub и AJA KUMO.</p>
-  </div>
-</div>
-<ul class="badges"><li>iPhone</li><li>iPad</li><li>Blackmagic Videohub</li><li>AJA KUMO</li><li>демо-матрица без железа</li></ul>
-
-<p class="lead">Выберите выход, выберите источник, отправьте. VideoHub Control управляет матрицами Blackmagic Design Videohub и AJA KUMO по локальной сети — из аппаратной, со сцены или из зала, с телефона в руке.</p>
-
-<div class="phones">
-  <img src="img/phone-list.jpg" alt="iPhone: список матриц, у каждой статус связи и текущий рутинг одного выхода" width="660" height="1434">
-  <img src="img/phone-routing.jpg" alt="iPhone: экран рутинга — колесо выходов, кнопка Routing и колесо источников" width="660" height="1434">
-  <img src="img/phone-edit.jpg" alt="iPhone: редактирование матрицы и выбор выхода, за которым следит строка в списке" width="660" height="1434">
-</div>
-
-<h2>Список матриц</h2>
-<p>Сохранённые матрицы видно сразу: на связи ли каждая и куда сейчас скоммутирован выбранный вами выход — например, что идёт в Program. Марки различаются цветом: Blackmagic — оранжевый, AJA — сине-голубой. Videohub, которые объявляют себя в сети, находятся сами, KUMO добавляется по адресу. Хаб запоминается по его Unique ID, поэтому если DHCP выдал ему новый адрес, обновится сохранённая строка, а не появится дубликат.</p>
-
-<h2>Рутинг</h2>
-<p>Верхнее колесо — выход, нижнее — источник. Нижнее колесо само встаёт на вход, который сейчас идёт в выбранный выход, поэтому видно, что вы меняете. Команда уходит по второму тапу «Routing» — от случайного переключения в эфире; подтверждение можно выключить в настройках. Кнопка становится зелёной, когда матрица подтвердила рутинг, а если выход переключил другой оператор, колесо подтянется само.</p>
-<p>Долгое нажатие на колесо переименовывает порт. Имя записывается в саму матрицу, так что его видят все операторы и все программы.</p>
-
-<h2>Блокировка выходов и пресеты</h2>
-<p>Выход можно заблокировать, чтобы его никто не переключил. Чужая блокировка видна, и перед её снятием приложение спросит. Пресет сохраняет всю таблицу рутинга матрицы — у Studio Videohub вместе с мониторными выходами — и отправляет её одной командой. Блокировка и пресеты — встроенные покупки.</p>
-
-<figure>
-  <img src="img/ipad-side-by-side.jpg" alt="iPad: список матриц слева, экран рутинга справа" width="1280" height="960">
-  <figcaption>На iPad список и экран рутинга стоят рядом.</figcaption>
-</figure>
-
-<h2>И ещё</h2>
-<ul>
-  <li>Демо-матрица 16×16 — посмотреть приложение без железа.</li>
-  <li>Нестандартный порт пишется прямо в адресе: <code>10.0.0.2:9991</code>.</li>
-  <li>Studio Videohub: мониторные выходы идут в том же колесе после обычных.</li>
-  <li>AJA KUMO 16×4, 16×16, 32×32 и 64×64 — рутинг, блокировка, имена портов и пресеты.</li>
-  <li>VoiceOver: у кнопок есть подписи, переименование и пресеты доступны действиями, а смена состояния объявляется голосом.</li>
-  <li>Старые Compact и Smart Videohub тоже подключаются.</li>
-  <li>Матрицей можно поделиться ссылкой — она добавится в список на другом телефоне.</li>
-  <li>Журнал диагностики из настроек, если матрица ведёт себя не так, как ожидается.</li>
-</ul>
-
-<ul class="links">
-  <li><a href="https://apps.apple.com/app/id1438038502">App Store</a></li>
-  <li><a href="support.html">Поддержка</a></li>
-  <li><a href="privacy.html">Политика конфиденциальности</a></li>
-</ul>
-</section>
 
 <section id="en" lang="en">
 <div class="hero">
@@ -114,13 +62,68 @@
 </ul>
 
 <ul class="links">
+  <li><a href="https://veilixlab.com/en/videohub-control/">Page on veilixlab.com</a></li>
   <li><a href="https://apps.apple.com/app/id1438038502">App Store</a></li>
   <li><a href="support.html#en">Support</a></li>
   <li><a href="privacy.html#en">Privacy Policy</a></li>
 </ul>
 </section>
 
+<section id="ru" lang="ru">
+<div class="hero">
+  <img src="icon.png" alt="">
+  <div>
+    <h1>VideoHub Control</h1>
+    <p>Пульт для матриц Blackmagic Videohub и AJA KUMO.</p>
+  </div>
+</div>
+<ul class="badges"><li>iPhone</li><li>iPad</li><li>Blackmagic Videohub</li><li>AJA KUMO</li><li>демо-матрица без железа</li></ul>
+
+<p class="lead">Выберите выход, выберите источник, отправьте. VideoHub Control управляет матрицами Blackmagic Design Videohub и AJA KUMO по локальной сети — из аппаратной, со сцены или из зала, с телефона в руке.</p>
+
+<div class="phones">
+  <img src="img/phone-list.jpg" alt="iPhone: список матриц, у каждой статус связи и текущий рутинг одного выхода" width="660" height="1434">
+  <img src="img/phone-routing.jpg" alt="iPhone: экран рутинга — колесо выходов, кнопка Routing и колесо источников" width="660" height="1434">
+  <img src="img/phone-edit.jpg" alt="iPhone: редактирование матрицы и выбор выхода, за которым следит строка в списке" width="660" height="1434">
+</div>
+
+<h2>Список матриц</h2>
+<p>Сохранённые матрицы видно сразу: на связи ли каждая и куда сейчас скоммутирован выбранный вами выход — например, что идёт в Program. Марки различаются цветом: Blackmagic — оранжевый, AJA — сине-голубой. Videohub, которые объявляют себя в сети, находятся сами, KUMO добавляется по адресу. Хаб запоминается по его Unique ID, поэтому если DHCP выдал ему новый адрес, обновится сохранённая строка, а не появится дубликат.</p>
+
+<h2>Рутинг</h2>
+<p>Верхнее колесо — выход, нижнее — источник. Нижнее колесо само встаёт на вход, который сейчас идёт в выбранный выход, поэтому видно, что вы меняете. Команда уходит по второму тапу «Routing» — от случайного переключения в эфире; подтверждение можно выключить в настройках. Кнопка становится зелёной, когда матрица подтвердила рутинг, а если выход переключил другой оператор, колесо подтянется само.</p>
+<p>Долгое нажатие на колесо переименовывает порт. Имя записывается в саму матрицу, так что его видят все операторы и все программы.</p>
+
+<h2>Блокировка выходов и пресеты</h2>
+<p>Выход можно заблокировать, чтобы его никто не переключил. Чужая блокировка видна, и перед её снятием приложение спросит. Пресет сохраняет всю таблицу рутинга матрицы — у Studio Videohub вместе с мониторными выходами — и отправляет её одной командой. Блокировка и пресеты — встроенные покупки.</p>
+
+<figure>
+  <img src="img/ipad-side-by-side.jpg" alt="iPad: список матриц слева, экран рутинга справа" width="1280" height="960">
+  <figcaption>На iPad список и экран рутинга стоят рядом.</figcaption>
+</figure>
+
+<h2>И ещё</h2>
+<ul>
+  <li>Демо-матрица 16×16 — посмотреть приложение без железа.</li>
+  <li>Нестандартный порт пишется прямо в адресе: <code>10.0.0.2:9991</code>.</li>
+  <li>Studio Videohub: мониторные выходы идут в том же колесе после обычных.</li>
+  <li>AJA KUMO 16×4, 16×16, 32×32 и 64×64 — рутинг, блокировка, имена портов и пресеты.</li>
+  <li>VoiceOver: у кнопок есть подписи, переименование и пресеты доступны действиями, а смена состояния объявляется голосом.</li>
+  <li>Старые Compact и Smart Videohub тоже подключаются.</li>
+  <li>Матрицей можно поделиться ссылкой — она добавится в список на другом телефоне.</li>
+  <li>Журнал диагностики из настроек, если матрица ведёт себя не так, как ожидается.</li>
+</ul>
+
+<ul class="links">
+  <li><a href="https://veilixlab.com/ru/videohub-control/">Страница на veilixlab.com</a></li>
+  <li><a href="https://apps.apple.com/app/id1438038502">App Store</a></li>
+  <li><a href="support.html#ru">Поддержка</a></li>
+  <li><a href="privacy.html#ru">Политика конфиденциальности</a></li>
+</ul>
+</section>
+
 <footer>© 2026 VideoHub Control · VideoHub Control is not affiliated with or endorsed by Blackmagic Design or AJA Video Systems. Videohub is a trademark of Blackmagic Design; KUMO is a trademark of AJA Video Systems.</footer>
 </main>
+<script src="../lang.js"></script>
 </body>
 </html>

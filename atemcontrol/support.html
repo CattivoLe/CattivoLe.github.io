@@ -1,10 +1,10 @@
 <!doctype html>
-<html lang="ru">
+<html lang="en">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>ATEM Control — поддержка</title>
-<meta name="description" content="ATEM Control для iPhone: что делать, если микшер не подключается, не видно макросов, не приходят сигналы операторам или не работает шейдинг камер.">
+<title>ATEM Control: support</title>
+<meta name="description" content="ATEM Control for iPhone: what to do when the switcher does not connect, macros are missing, cues do not reach the operators or camera shading does not work.">
 <link rel="stylesheet" href="../style.css">
 <link rel="stylesheet" href="page.css">
 <link rel="icon" href="icon.png">
@@ -13,45 +13,8 @@
 <main>
 <header class="top">
   <a class="brand" href="./"><img src="icon.png" alt="">ATEM Control</a>
-  <nav class="lang"><a href="#ru" aria-current="true">RU</a><a href="#en">EN</a></nav>
+  <nav class="lang"><a href="#en" aria-current="true">EN</a><a href="#ru">RU</a></nav>
 </header>
-
-<section id="ru" lang="ru">
-<h1>Поддержка</h1>
-<p class="lead">ATEM Control для iPhone и видеомикшеры Blackmagic ATEM: подключение, макросы, звук, камеры и сигналы операторам.</p>
-
-<p>Нашли ошибку или есть вопрос — создайте обращение в <a href="https://github.com/CattivoLe/ATEMControl/issues">GitHub Issues</a>. Напишите модель микшера, модель iPhone, версию iOS и что происходило.</p>
-<ul class="links">
-  <li><a href="https://github.com/CattivoLe/ATEMControl/issues/new?title=%5BATEM%20Control%5D%20">Сообщить о проблеме</a></li>
-  <li><a href="privacy.html">Политика конфиденциальности</a></li>
-  <li><a href="./">О приложении</a></li>
-</ul>
-
-<h2>Подключение</h2>
-<p><strong>Микшер не подключается.</strong><br>Телефон и микшер должны быть в одной сети. Проверьте адрес микшера в ATEM Software Control и что iPhone не в гостевой сети Wi-Fi: там устройства обычно изолированы друг от друга. В Настройках iOS → Конфиденциальность и безопасность → Локальная сеть доступ для ATEM Control должен быть включён.</p>
-<p><strong>Связь рвётся во время передачи.</strong><br>Микшер держит ограниченное число управляющих подключений. Закройте лишние ATEM Software Control и панели, которые висят на том же микшере.</p>
-<p><strong>Экран гаснет.</strong><br>Пока приложение открыто, оно само не даёт экрану погаснуть. Если экран всё же гаснет, проверьте режим энергосбережения.</p>
-
-<h2>Панель</h2>
-<p><strong>Кнопки не нажимаются.</strong><br>Панель заперта замком в строке подключения — так сделано, чтобы в эфире ничего не нажалось случайно. Нажмите замок ещё раз.</p>
-<p><strong>Как поменять вход на кнопке?</strong><br>Удерживайте кнопку: там же выбирается другой источник и ставится фотография.</p>
-<p><strong>Нет второй ступени ME2.</strong><br>Она появляется только на микшерах с двумя M/E; ATEM Mini их не имеет.</p>
-
-<h2>Макросы</h2>
-<p><strong>Список пуст.</strong><br>Приложение показывает макросы, записанные в самом микшере. Запишите их в ATEM Software Control — в списке появятся имя и описание.</p>
-<p><strong>Макрос остановился и ждёт.</strong><br>В нём есть пауза «ждать оператора»: нажмите «Continue». Остановить совсем — красной кнопкой.</p>
-<p><strong>Жёлтая строка «Contains operations this switcher can't replay».</strong><br>Макрос записан на другой модели и содержит то, чего у этого микшера нет. Запустить можно, но часть шагов пропадёт.</p>
-
-<h2>Сигналы операторам (Crew)</h2>
-<p><strong>«No phones yet», хотя ATEM Tally открыт.</strong><br>Нужна версия ATEM Tally 1.5 или новее: в более ранних приёма сигналов нет. Оба телефона должны быть в одной сети, и обоим приложениям нужен доступ к локальной сети в настройках iOS.</p>
-<p><strong>Сигнал остался «DELIVERED».</strong><br>Значит, он дошёл, но оператор не коснулся карточки. Карточка живёт на его экране восемь секунд.</p>
-<p><strong>Оператор не видит сигналов вовсе.</strong><br>Проверьте у него в ATEM Tally переключатель приёма сигналов и то, что он выбрал свою камеру: адресные сигналы приходят только на выбранный вход.</p>
-<p><strong>Сигналы идут через микшер?</strong><br>Нет. Телефоны находят друг друга по Bonjour и общаются напрямую; микшер о сигналах не знает.</p>
-
-<h2>Звук и камеры</h2>
-<p><strong>Нет фейдеров или они не двигаются.</strong><br>Микшеры с классическим и с Fairlight-микшером поддерживаются оба, но набор входов задаёт сам микшер. Если вход переведён в AFV, уровень ведёт микшер.</p>
-<p><strong>Шейдинг камеры ничего не меняет.</strong><br>Шейдинг идёт к камерам Blackmagic по SDI или HDMI через микшер. Камера должна быть настроена на тот же номер, что и вход микшера, а у HDMI-камер часть параметров недоступна.</p>
-</section>
 
 <section id="en" lang="en">
 <h1>Support</h1>
@@ -61,7 +24,7 @@
 <ul class="links">
   <li><a href="https://github.com/CattivoLe/ATEMControl/issues/new?title=%5BATEM%20Control%5D%20">Report a problem</a></li>
   <li><a href="privacy.html#en">Privacy Policy</a></li>
-  <li><a href="./">About the app</a></li>
+  <li><a href="./#en">About the app</a></li>
 </ul>
 
 <h2>Connecting</h2>
@@ -90,7 +53,45 @@
 <p><strong>Camera shading changes nothing.</strong><br>Shading reaches Blackmagic cameras over SDI or HDMI through the switcher. The camera has to be set to the same number as the switcher input, and on HDMI cameras some parameters are not available.</p>
 </section>
 
+<section id="ru" lang="ru">
+<h1>Поддержка</h1>
+<p class="lead">ATEM Control для iPhone и видеомикшеры Blackmagic ATEM: подключение, макросы, звук, камеры и сигналы операторам.</p>
+
+<p>Нашли ошибку или есть вопрос — создайте обращение в <a href="https://github.com/CattivoLe/ATEMControl/issues">GitHub Issues</a>. Напишите модель микшера, модель iPhone, версию iOS и что происходило.</p>
+<ul class="links">
+  <li><a href="https://github.com/CattivoLe/ATEMControl/issues/new?title=%5BATEM%20Control%5D%20">Сообщить о проблеме</a></li>
+  <li><a href="privacy.html#ru">Политика конфиденциальности</a></li>
+  <li><a href="./#ru">О приложении</a></li>
+</ul>
+
+<h2>Подключение</h2>
+<p><strong>Микшер не подключается.</strong><br>Телефон и микшер должны быть в одной сети. Проверьте адрес микшера в ATEM Software Control и что iPhone не в гостевой сети Wi-Fi: там устройства обычно изолированы друг от друга. В Настройках iOS → Конфиденциальность и безопасность → Локальная сеть доступ для ATEM Control должен быть включён.</p>
+<p><strong>Связь рвётся во время передачи.</strong><br>Микшер держит ограниченное число управляющих подключений. Закройте лишние ATEM Software Control и панели, которые висят на том же микшере.</p>
+<p><strong>Экран гаснет.</strong><br>Пока приложение открыто, оно само не даёт экрану погаснуть. Если экран всё же гаснет, проверьте режим энергосбережения.</p>
+
+<h2>Панель</h2>
+<p><strong>Кнопки не нажимаются.</strong><br>Панель заперта замком в строке подключения — так сделано, чтобы в эфире ничего не нажалось случайно. Нажмите замок ещё раз.</p>
+<p><strong>Как поменять вход на кнопке?</strong><br>Удерживайте кнопку: там же выбирается другой источник и ставится фотография.</p>
+<p><strong>Нет второй ступени ME2.</strong><br>Она появляется только на микшерах с двумя M/E; ATEM Mini их не имеет.</p>
+
+<h2>Макросы</h2>
+<p><strong>Список пуст.</strong><br>Приложение показывает макросы, записанные в самом микшере. Запишите их в ATEM Software Control — в списке появятся имя и описание.</p>
+<p><strong>Макрос остановился и ждёт.</strong><br>В нём есть пауза «ждать оператора»: нажмите «Continue». Остановить совсем — красной кнопкой.</p>
+<p><strong>Жёлтая строка «Contains operations this switcher can't replay».</strong><br>Макрос записан на другой модели и содержит то, чего у этого микшера нет. Запустить можно, но часть шагов пропадёт.</p>
+
+<h2>Сигналы операторам (Crew)</h2>
+<p><strong>«No phones yet», хотя ATEM Tally открыт.</strong><br>Нужна версия ATEM Tally 1.5 или новее: в более ранних приёма сигналов нет. Оба телефона должны быть в одной сети, и обоим приложениям нужен доступ к локальной сети в настройках iOS.</p>
+<p><strong>Сигнал остался «DELIVERED».</strong><br>Значит, он дошёл, но оператор не коснулся карточки. Карточка живёт на его экране восемь секунд.</p>
+<p><strong>Оператор не видит сигналов вовсе.</strong><br>Проверьте у него в ATEM Tally переключатель приёма сигналов и то, что он выбрал свою камеру: адресные сигналы приходят только на выбранный вход.</p>
+<p><strong>Сигналы идут через микшер?</strong><br>Нет. Телефоны находят друг друга по Bonjour и общаются напрямую; микшер о сигналах не знает.</p>
+
+<h2>Звук и камеры</h2>
+<p><strong>Нет фейдеров или они не двигаются.</strong><br>Микшеры с классическим и с Fairlight-микшером поддерживаются оба, но набор входов задаёт сам микшер. Если вход переведён в AFV, уровень ведёт микшер.</p>
+<p><strong>Шейдинг камеры ничего не меняет.</strong><br>Шейдинг идёт к камерам Blackmagic по SDI или HDMI через микшер. Камера должна быть настроена на тот же номер, что и вход микшера, а у HDMI-камер часть параметров недоступна.</p>
+</section>
+
 <footer>ATEM Control · <a href="./">О приложении / About</a> · <a href="privacy.html">Политика / Privacy</a></footer>
 </main>
+<script src="../lang.js"></script>
 </body>
 </html>

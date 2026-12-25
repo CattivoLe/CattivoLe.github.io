@@ -48,6 +48,7 @@ Veilix questions go to [its own repository](https://github.com/CattivoLe/Veilix/
 ```
 ├── index.html            список приложений
 ├── style.css             общий стиль (светлая и тёмная тема)
+├── lang.js               выбор раздела по языку браузера
 ├── 404.html
 ├── covercast/
 │   ├── index.html        о приложении      → Marketing URL
@@ -111,8 +112,10 @@ Veilix questions go to [its own repository](https://github.com/CattivoLe/Veilix/
     └── img/              скриншоты из AppStore/screenshots репозитория VideoHubControl
 ```
 
-Каждая страница двуязычная: секции `#ru` и `#en` на одной странице, ссылки на
-английскую версию ведут на `…#en`.
+Каждая страница двуязычная: секции `#en` и `#ru` на одной странице, английская
+первой, `<title>` и описание тоже на английском. Ссылки внутри раздела ведут на
+`…#en` или `…#ru`. Без якоря `lang.js` отправляет русскоязычный браузер к `#ru`.
+Страницы «О приложении» ссылаются на https://veilixlab.com/.
 
 Адреса вписаны в самих приложениях и в `fastlane/metadata/*/` их репозиториев
 (у Probe Lab ещё в `ProbeLab/Model/AppLinks.swift`). **Не переименовывайте файлы
