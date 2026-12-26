@@ -13,8 +13,7 @@ Support pages and privacy policies for my apps.
 | **Learn Notes** («Учить Ноты») — ноты на стане, пианино, слух и гитара / reading music: staff, piano, ear and guitar. iPhone, iPad | [О приложении / About](https://cattivole.github.io/learnnotes/) · [Поддержка / Support](https://cattivole.github.io/learnnotes/support.html) · [Политика / Privacy](https://cattivole.github.io/learnnotes/privacy.html) |
 | **Фото Логгер / Film Photo Logger** — журнал плёночной съёмки и таймер проявки / a film shooting log and development timer. iPhone, iPad | [О приложении / About](https://cattivole.github.io/photologger/) · [Поддержка / Support](https://cattivole.github.io/photologger/support.html) · [Политика / Privacy](https://cattivole.github.io/photologger/privacy.html) |
 | **Plexis** (Plexis Graph) — граф связей сети и угроз / a link graph of networks and threats. iPhone, Mac | [О приложении / About](https://cattivole.github.io/plexis/) · [Поддержка / Support](https://cattivole.github.io/plexis/support.html) · [Политика / Privacy](https://cattivole.github.io/plexis/privacy.html) |
-| **Probe Lab** — карманная лаборатория цифровой безопасности / a pocket digital-security lab. iPhone | [Поддержка / Support](https://cattivole.github.io/probelab/) · [Политика / Privacy](https://cattivole.github.io/probelab/privacy.html) |
-| **Spectra** — проверка сети, Bluetooth и ссылок; до версии 2.0 Probe Lab / network, Bluetooth and link checks; Probe Lab until version 2.0. iPhone ([исходный код / source](https://github.com/CattivoLe/Spectra)) | [Поддержка / Support](https://cattivole.github.io/spectra/) · [Политика / Privacy](https://cattivole.github.io/spectra/privacy.html) |
+| **Spectra** — проверка сети, Bluetooth и ссылок; до версии 2.1 Probe Lab / network, Bluetooth and link checks; Probe Lab until version 2.1. iPhone ([исходный код / source](https://github.com/CattivoLe/Spectra)) | [Поддержка / Support](https://cattivole.github.io/spectra/) · [Политика / Privacy](https://cattivole.github.io/spectra/privacy.html) |
 | **Veilix** — секреты внутри обычных фотографий / secrets inside ordinary photos. iPhone, iPad, Android ([исходный код / source](https://github.com/CattivoLe/Veilix)) | [О приложении / About](https://cattivole.github.io/veilix/) · [Поддержка / Support](https://cattivole.github.io/veilix/support.html) · [Политика / Privacy](https://cattivole.github.io/veilix/privacy.html) |
 | **VideoHub Control** — пульт для Blackmagic Videohub и AJA KUMO / a remote for Blackmagic Videohub and AJA KUMO routers. iPhone, iPad | [О приложении / About](https://cattivole.github.io/videohubcontrol/) · [Поддержка / Support](https://cattivole.github.io/videohubcontrol/support.html) · [Политика / Privacy](https://cattivole.github.io/videohubcontrol/privacy.html) |
 
@@ -79,9 +78,9 @@ Veilix questions go to [its own repository](https://github.com/CattivoLe/Veilix/
 │   ├── privacy.html      политика          → Privacy Policy URL (и ссылка в «О приложении»)
 │   ├── page.css          фиолетовый акцент (#5b3fd6 / #a08bff) поверх ../style.css
 │   └── icon.png
-├── probelab/             прежнее имя Spectra: на эти адреса ссылаются версии до 2.0
-│   ├── index.html        поддержка         → Support URL
-│   ├── privacy.html      политика          → Privacy Policy URL
+├── probelab/             прежнее имя Spectra: на эти адреса ссылаются версии до 2.1, не удалять
+│   ├── index.html        переход на ../spectra/
+│   ├── privacy.html      переход на ../spectra/privacy.html
 │   └── icon.png
 ├── spectra/
 │   ├── index.html        о приложении и поддержка → Marketing URL и Support URL
@@ -133,7 +132,7 @@ Connect: меняете одно — меняйте и другое, вмест�
 
 ### Новое приложение
 
-1. Скопируйте `probelab/` в папку с коротким именем, например `myapp/`;
+1. Скопируйте `learnnotes/` в папку с коротким именем, например `myapp/`;
    замените тексты, иконку и `<title>`. Общий стиль подключается как
    `../style.css`, свой акцент — отдельным `page.css`, как у CoverCast.
 2. Добавьте строку в таблицу в корневом `index.html` и в этот README.
