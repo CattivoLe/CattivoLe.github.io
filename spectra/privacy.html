@@ -19,7 +19,7 @@
 <section id="en" lang="en">
 <h1>Privacy Policy</h1>
 <p class="lead">In short: Spectra does not collect data about you. Everything the app finds is kept on your iPhone.</p>
-<p class="muted">Effective December 25, 2026. Covers Spectra for iPhone from the App Store (called Probe Lab until version 2.1) and its Share extension. The other editions are built from the <a href="https://github.com/CattivoLe/Spectra">public source code</a> and are described there.</p>
+<p class="muted">Effective December 28, 2026. Covers Spectra for iPhone from the App Store (called Probe Lab until version 2.1) and its Share extension. The other editions are built from the <a href="https://github.com/CattivoLe/Spectra">public source code</a> and are described there.</p>
 
 <h2>What we don't do</h2>
 <ul>
@@ -32,7 +32,28 @@
 <p>Network, Bluetooth and Wi-Fi sensor scan results, check history, the names and trust marks you give devices, and app settings. The developer does not receive it. It leaves the phone only if you export a file yourself through Share, or in your own iPhone backup if you have one turned on. Records can be deleted in each tab's History, everything at once by deleting the app.</p>
 
 <h2>Wi-Fi sensor</h2>
-<p>Works only if you connect a sensor board of your own. The board listens to the radio and passes the app, over Bluetooth, the Wi-Fi networks around you, the devices on them and warnings about disconnection attacks. The app keeps this in History on the iPhone, like any other scan. Packet recording starts only when you ask; the recording stays in the app's memory until you save it as a file through Share. The board can also gather scans without the phone: they stay in its own memory until the app picks them up. If the board is on the same network as the iPhone, it can find the hardware addresses of devices there and send the packet that wakes one; the app asks it over Bluetooth, and nothing goes beyond that network.</p>
+<p>Works only if you connect a sensor board of your own. The board listens to the radio and passes the app, over Bluetooth, the Wi-Fi networks around you, the devices on them and warnings about disconnection attacks. The app keeps this in History on the iPhone, like any other scan. Packet recording starts only when you ask; the recording stays in the app's memory until you save it as a file through Share. The board can also gather scans without the phone: they stay in its own memory until the app picks them up. A board with a GPS receiver also notes the place of such a scan; the app keeps it in History, and a history file you export has it too. If the board is on the same network as the iPhone, it can find the hardware addresses of devices there and send the packet that wakes one; the app asks it over Bluetooth, and nothing goes beyond that network.</p>
+
+<h2>Checkup</h2>
+<p>The checkup and the hotel check described below are in versions after 2.1. Each runs only when you start it.</p>
+<ul>
+  <li>Devices and open ports are looked for only on a network you have called your own. On any other network the checkup looks at the connection, tracker tags nearby and the iPhone itself: whether it has a passcode.</li>
+  <li>For the connection it contacts Cloudflare, asks the DNS server your iPhone uses for a few well-known names and two that do not exist, and opens a secure connection to Apple, Google, Cloudflare and Wikipedia to look at the certificate. No page of theirs is loaded. If the DNS answers differ, it also connects to the address DNS gave.</li>
+  <li>The last 100 checkups are kept on the iPhone: names of networks and devices, their addresses, hardware addresses included where the app knows them, and what was found. The app also remembers which networks you called your own and the devices seen there, to point out new ones. Delete all checkups erases all of this, together with the hotel check.</li>
+  <li>The PDF report is made on the iPhone and leaves it only when you share it. By default it has no names of networks or devices and no addresses. If you turn names on, it has them and the local IP addresses. It never has hardware addresses. The file is not encrypted.</li>
+  <li>The reminder is a notification your iPhone shows by itself, if you turn it on. It mentions only the date of the last checkup, and may be readable on the locked screen.</li>
+</ul>
+
+<h2>Hotel or rental</h2>
+<p>A second mode of the checkup, for a place you stay at: it looks for cameras and tracker tags. It cannot find every camera and says so in each result.</p>
+<ul>
+  <li>Nothing is sent into the network of that place until you tap Check this network and Bluetooth. You are asked every time. With Bluetooth only, nothing is sent into it at all.</li>
+  <li>After you agree, the app asks the devices on that network what they are: whether they answer on a few ports, how they announce themselves and what their start page is called. It enters no passwords and opens no video. Whoever runs the network may be able to see that your iPhone asked.</li>
+  <li>To learn whether iOS lets it reach the local network, the app announces itself there for a moment as “Spectra-” and eight random characters. Your name and the name of your iPhone are not in it.</li>
+  <li>Outside that network it contacts only Cloudflare, to see whether there is internet: Cloudflare sees your IP address.</li>
+  <li>A connected Wi-Fi sensor only listens and does not join that network. About a device that keeps sending, the result holds its maker, how much it sends and how strong its signal is, not its address. What else the board hears is described under Wi-Fi sensor.</li>
+  <li>Only the last check is kept, on the iPhone: the name and address range of the network, how many devices answered, those that looked like a camera or a tag, with their name and local IP address, and your marks in the list for looking around the room. Hardware addresses are not kept. The next check replaces it; you can also erase it with Delete this check.</li>
+</ul>
 
 <h2>Assistant</h2>
 <ul>
@@ -48,29 +69,29 @@
 <h2>Permissions</h2>
 <table>
   <tr><th>Permission</th><th>Why</th></tr>
-  <tr><td>Local Network</td><td>Find the devices on the network your iPhone is joined to and check their open ports; wake a device when you ask. A Samsung TV asks you once whether to allow it and gives the app a key, which is kept in this iPhone's keychain and used only with that TV.</td></tr>
-  <tr><td>Bluetooth</td><td>Show the Bluetooth devices around you, including tracker tags, and connect to a Wi-Fi sensor if you have one.</td></tr>
+  <tr><td>Local Network</td><td>Find the devices on the network your iPhone is joined to and check their open ports; wake a device when you ask; look for cameras where you stay, after you agree. A Samsung TV asks you once whether to allow it and gives the app a key, which is kept in this iPhone's keychain and used only with that TV.</td></tr>
+  <tr><td>Bluetooth</td><td>Show the Bluetooth devices around you, including tracker tags, look for tags during a checkup, and connect to a Wi-Fi sensor if you have one.</td></tr>
   <tr><td>Camera</td><td>Read a QR code and check the link inside. Nothing is recorded.</td></tr>
   <tr><td>Location</td><td>Only to read the Wi-Fi name, which iOS ties to location access. Off by default; your location is not used.</td></tr>
   <tr><td>Face ID</td><td>Lock the app and the assistant's summaries from other people, if you turn the lock on. iOS does the check: the app learns only the result.</td></tr>
-  <tr><td>Notifications</td><td>Tell you when a new device joins your network.</td></tr>
+  <tr><td>Notifications</td><td>Tell you when a new device joins your network, and remind you about a checkup if you turn reminders on.</td></tr>
 </table>
 
 <h2>Third-party services</h2>
 <p>When you run certain checks, the app contacts outside services directly from the iPhone. As with opening any website, they see your IP address and handle it under their own policies. Spectra sends them nothing beyond what the check needs.</p>
 <table>
   <tr><th>Service</th><th>When, and what it sees</th></tr>
-  <tr><td>Cloudflare (1.1.1.1, speed.cloudflare.com, cloudflare-dns.com)</td><td>Connection check, traceroute and speed test: your IP address and the amount of data transferred.</td></tr>
+  <tr><td>Cloudflare (1.1.1.1, speed.cloudflare.com, cloudflare-dns.com)</td><td>Connection check, checkup, hotel check, traceroute and speed test: your IP address and the amount of data transferred. To compare DNS answers, it is asked for the addresses of a few well-known sites.</td></tr>
   <tr><td>ipwho.is</td><td>Provider and city lookups: your public IP address, the public address of your DNS resolver and the public addresses of traceroute hops. Private addresses are not sent.</td></tr>
   <tr><td>check-host.net</td><td>Ping, traceroute and port checks of your public address from other countries: your IP address and the ports checked.</td></tr>
   <tr><td>Measurement Lab</td><td>The nearest servers are asked for when you open the server list: M-Lab sees your IP address. A measurement runs only if you pick such a server. M-Lab publishes measurement results, including the IP address, as open data; the app tells you so when you pick it.</td></tr>
   <tr><td>Domain registries (RDAP) and IANA</td><td>Domain age check for a link: the domain name.</td></tr>
   <tr><td>The site being checked</td><td>Certificate and redirect checks of a link: a request without loading the page.</td></tr>
-  <tr><td>Reference sites (apple.com, google.com, cloudflare.com, wikipedia.org and sites in several countries)</td><td>HTTPS interception and country reachability checks: an ordinary connection to the site.</td></tr>
+  <tr><td>Reference sites (apple.com, google.com, cloudflare.com, wikipedia.org and sites in several countries)</td><td>HTTPS interception checks, also in the checkup, and country reachability checks: an ordinary connection to the site.</td></tr>
   <tr><td>Access check sites (google.com, cloudflare.com, wikipedia.org, github.com, microsoft.com, ya.ru, vk.com, gosuslugi.ru, ozon.ru, mail.ru, youtube.com, instagram.com, facebook.com, x.com, discord.com, linkedin.com)</td><td>The access traffic light of the connection check: a secure connection without loading a page. The site sees your IP address, the network sees the site's name.</td></tr>
   <tr><td>My sites</td><td>The same connection to the sites on your list, when you tap.</td></tr>
   <tr><td>Traceroute hops and target</td><td>Traceroute to the address you choose: ICMP service packets.</td></tr>
-  <tr><td>DNS (whoami.akamai.net and names that do not exist)</td><td>The check of who answers DNS lookups: the questions go to the DNS server your iPhone uses.</td></tr>
+  <tr><td>DNS (whoami.akamai.net and names that do not exist)</td><td>The check of who answers DNS lookups, partly also in the checkup: the questions go to the DNS server your iPhone uses.</td></tr>
   <tr><td>Apple Maps</td><td>The traceroute map (Pro): the part of the map you look at.</td></tr>
   <tr><td>NVD, the US vulnerability database (nist.gov)</td><td>Known vulnerabilities of a device, only when you ask: its model and the names and versions of its programs, shown to you first, and your IP address. The device's address and the name you gave it are not sent.</td></tr>
   <tr><td>veilixlab.com, the developer's website</td><td>Firmware for a Wi-Fi sensor, only when you check for a new one: your IP address and the type of board.</td></tr>
@@ -93,7 +114,7 @@
 <section id="ru" lang="ru">
 <h1>Политика конфиденциальности</h1>
 <p class="lead">Коротко: Spectra не собирает данные о вас. Всё, что приложение находит, хранится на вашем iPhone.</p>
-<p class="muted">Действует с 25 декабря 2026 года. Относится к Spectra для iPhone из App Store (до версии 2.1 — Probe Lab) и её расширению в меню «Поделиться». Другие редакции собираются из <a href="https://github.com/CattivoLe/Spectra">опубликованного кода</a> и описаны там.</p>
+<p class="muted">Действует с 28 декабря 2026 года. Относится к Spectra для iPhone из App Store (до версии 2.1 — Probe Lab) и её расширению в меню «Поделиться». Другие редакции собираются из <a href="https://github.com/CattivoLe/Spectra">опубликованного кода</a> и описаны там.</p>
 
 <h2>Что мы не делаем</h2>
 <ul>
@@ -106,7 +127,28 @@
 <p>Результаты сканирования сети, Bluetooth и сенсора Wi-Fi, история проверок, названия и отметки доверия, которые вы дали устройствам, и настройки приложения. Разработчик их не получает. Наружу они попадают, только если вы сами экспортируете файл через «Поделиться» или если у вас включено резервное копирование iPhone. Записи истории можно удалить в истории каждой вкладки, всё вместе — удалив приложение.</p>
 
 <h2>Сенсор Wi-Fi</h2>
-<p>Работает, только если вы подключили свою плату-сенсор. Плата слушает эфир и передаёт приложению по Bluetooth сети Wi-Fi вокруг, устройства в них и предупреждения об атаках отключения. Приложение хранит это в истории на iPhone, как и другие проверки. Запись пакетов начинается только по вашей команде; запись остаётся в памяти приложения, пока вы не сохраните её файлом через «Поделиться». Плата может собирать данные и без телефона: они лежат в её памяти, пока их не заберёт приложение. Если плата в той же сети, что и iPhone, она может узнать MAC-адреса устройств и отправить пакет, который их будит; приложение просит её об этом по Bluetooth, за пределы этой сети ничего не уходит.</p>
+<p>Работает, только если вы подключили свою плату-сенсор. Плата слушает эфир и передаёт приложению по Bluetooth сети Wi-Fi вокруг, устройства в них и предупреждения об атаках отключения. Приложение хранит это в истории на iPhone, как и другие проверки. Запись пакетов начинается только по вашей команде; запись остаётся в памяти приложения, пока вы не сохраните её файлом через «Поделиться». Плата может собирать данные и без телефона: они лежат в её памяти, пока их не заберёт приложение. Плата с приёмником GPS записывает к такой проверке и место; приложение хранит его в истории, есть оно и в файле истории, который вы экспортируете. Если плата в той же сети, что и iPhone, она может узнать MAC-адреса устройств и отправить пакет, который их будит; приложение просит её об этом по Bluetooth, за пределы этой сети ничего не уходит.</p>
+
+<h2>Осмотр</h2>
+<p>Осмотр и проверка жилья, описанные ниже, есть в версиях новее 2.1. Каждая проверка начинается, только когда вы её запустите.</p>
+<ul>
+  <li>Устройства и открытые порты приложение ищет только в сети, которую вы назвали своей. В любой другой сети осмотр проверяет соединение, метки-трекеры рядом и сам iPhone: задан ли на нём код-пароль.</li>
+  <li>Для проверки соединения он обращается к Cloudflare, спрашивает у сервера DNS, которым пользуется iPhone, несколько известных имён и два несуществующих и открывает защищённое соединение с Apple, Google, Cloudflare и Wikipedia, чтобы посмотреть сертификат. Их страницы не загружаются. Если ответы DNS расходятся, приложение соединяется и с адресом, который назвал DNS.</li>
+  <li>На iPhone хранятся последние 100 осмотров: названия сетей и устройств, их адреса, включая MAC-адреса, если приложение их знает, и то, что нашлось. Приложение также помнит, какие сети вы назвали своими и какие устройства в них видело, чтобы замечать новые. «Удалить все осмотры» стирает всё это вместе с проверкой жилья.</li>
+  <li>Отчёт PDF создаётся на iPhone и покидает его, только если вы сами им поделитесь. По умолчанию в нём нет названий сетей и устройств и нет адресов. Если включить показ имён, в нём будут названия и локальные IP-адреса. MAC-адресов в нём не бывает. Файл не зашифрован.</li>
+  <li>Напоминание, если вы его включили, показывает сам iPhone. В нём есть только дата последнего осмотра; его могут прочитать на заблокированном экране.</li>
+</ul>
+
+<h2>Отель или съёмное жильё</h2>
+<p>Второй режим осмотра, для места, где вы остановились: ищет камеры и метки-трекеры. Он находит не все камеры и говорит об этом в каждом итоге.</p>
+<ul>
+  <li>В сеть этого места ничего не отправляется, пока вы не нажмёте «Проверить эту сеть и Bluetooth». Согласие нужно каждый раз. Если выбрать «Только Bluetooth», в сеть не уйдёт ничего.</li>
+  <li>После согласия приложение спрашивает устройства в этой сети, кто они: отвечают ли они на нескольких портах, как себя объявляют и как называется их начальная страница. Пароли оно не вводит и видео не открывает. Тот, кто управляет сетью, может увидеть, что ваш iPhone обращался к устройствам.</li>
+  <li>Чтобы узнать, пускает ли iOS приложение в локальную сеть, оно на мгновение объявляет себя в ней как «Spectra-» и восемь случайных знаков. Ни вашего имени, ни имени iPhone там нет.</li>
+  <li>За пределами этой сети приложение обращается только к Cloudflare, чтобы узнать, есть ли интернет: Cloudflare видит ваш IP-адрес.</li>
+  <li>Подключённый сенсор Wi-Fi только слушает эфир и к этой сети не подключается. Об устройстве, которое всё время что-то передаёт, в итоге есть производитель, объём передачи и уровень сигнала, но не адрес. Об остальном, что слышит плата, сказано в разделе «Сенсор Wi-Fi».</li>
+  <li>На iPhone хранится только последняя проверка: имя сети и диапазон её адресов, сколько устройств ответило, те из них, что похожи на камеру или метку, с названием и локальным IP-адресом, и ваши отметки в списке для осмотра комнаты. MAC-адреса не хранятся. Следующая проверка заменяет прежнюю; стереть её можно и кнопкой «Удалить проверку».</li>
+</ul>
 
 <h2>Ассистент</h2>
 <ul>
@@ -122,29 +164,29 @@
 <h2>Разрешения</h2>
 <table>
   <tr><th>Разрешение</th><th>Зачем</th></tr>
-  <tr><td>Локальная сеть</td><td>Найти устройства в сети, к которой подключён iPhone, и проверить их открытые порты; разбудить устройство по вашей команде. Телевизор Samsung один раз спросит у вас разрешение и выдаст приложению ключ: он хранится в связке ключей этого iPhone и нужен только для этого телевизора.</td></tr>
-  <tr><td>Bluetooth</td><td>Показать устройства Bluetooth рядом, включая метки-трекеры, и подключиться к сенсору Wi-Fi, если он у вас есть.</td></tr>
+  <tr><td>Локальная сеть</td><td>Найти устройства в сети, к которой подключён iPhone, и проверить их открытые порты; разбудить устройство по вашей команде; поискать камеры там, где вы остановились, после вашего согласия. Телевизор Samsung один раз спросит у вас разрешение и выдаст приложению ключ: он хранится в связке ключей этого iPhone и нужен только для этого телевизора.</td></tr>
+  <tr><td>Bluetooth</td><td>Показать устройства Bluetooth рядом, включая метки-трекеры, искать метки во время осмотра и подключиться к сенсору Wi-Fi, если он у вас есть.</td></tr>
   <tr><td>Камера</td><td>Прочитать QR-код и проверить ссылку в нём. Изображение не записывается.</td></tr>
   <tr><td>Геопозиция</td><td>Только чтобы узнать имя сети Wi-Fi: iOS выдаёт его лишь при доступе к геопозиции. Функция выключена по умолчанию, координаты не используются.</td></tr>
   <tr><td>Face ID</td><td>Закрыть приложение и сводки ассистента от посторонних, если вы включили блокировку. Проверяет iOS: приложение узнаёт только результат.</td></tr>
-  <tr><td>Уведомления</td><td>Сообщить, что в сети появилось новое устройство.</td></tr>
+  <tr><td>Уведомления</td><td>Сообщить, что в сети появилось новое устройство, и напомнить об осмотре, если вы включили напоминания.</td></tr>
 </table>
 
 <h2>Сторонние сервисы</h2>
 <p>Некоторые проверки по вашей команде обращаются к внешним сервисам напрямую с iPhone. Как и при открытии любого сайта, эти сервисы видят ваш IP-адрес и обрабатывают его по своим правилам. Spectra ничего им не передаёт сверх необходимого для проверки.</p>
 <table>
   <tr><th>Сервис</th><th>Когда и что видит</th></tr>
-  <tr><td>Cloudflare (1.1.1.1, speed.cloudflare.com, cloudflare-dns.com)</td><td>Проверка соединения, трассировка и тест скорости: IP-адрес и объём переданных данных.</td></tr>
+  <tr><td>Cloudflare (1.1.1.1, speed.cloudflare.com, cloudflare-dns.com)</td><td>Проверка соединения, осмотр, проверка жилья, трассировка и тест скорости: IP-адрес и объём переданных данных. Для сверки ответов DNS у него спрашиваются адреса нескольких известных сайтов.</td></tr>
   <tr><td>ipwho.is</td><td>Определение провайдера и города: ваш публичный IP-адрес, публичный адрес сервера DNS и публичные адреса узлов трассировки. Частные адреса не отправляются.</td></tr>
   <tr><td>check-host.net</td><td>Пинг, трассировка и проверка портов вашего публичного адреса из других стран: IP-адрес и номера проверяемых портов.</td></tr>
   <tr><td>Measurement Lab</td><td>Список ближайших серверов запрашивается, когда вы открываете выбор сервера: M-Lab видит IP-адрес. Измерение идёт, только если вы выберете такой сервер. M-Lab публикует результаты измерений вместе с IP-адресом как открытые данные; приложение предупреждает об этом при выборе.</td></tr>
   <tr><td>Реестры доменов (RDAP) и IANA</td><td>Проверка возраста домена по ссылке: имя домена.</td></tr>
   <tr><td>Проверяемый сайт</td><td>Проверка сертификата и переадресаций ссылки: запрос без загрузки страницы.</td></tr>
-  <tr><td>Эталонные сайты (apple.com, google.com, cloudflare.com, wikipedia.org и сайты разных стран)</td><td>Проверка подмены HTTPS и доступности стран: обычное соединение с сайтом.</td></tr>
+  <tr><td>Эталонные сайты (apple.com, google.com, cloudflare.com, wikipedia.org и сайты разных стран)</td><td>Проверка подмены HTTPS, в том числе в осмотре, и доступности стран: обычное соединение с сайтом.</td></tr>
   <tr><td>Сайты проверки доступа (google.com, cloudflare.com, wikipedia.org, github.com, microsoft.com, ya.ru, vk.com, gosuslugi.ru, ozon.ru, mail.ru, youtube.com, instagram.com, facebook.com, x.com, discord.com, linkedin.com)</td><td>Светофор доступа в проверке соединения: защищённое соединение без загрузки страницы. Сайт видит IP-адрес, сеть — имя сайта.</td></tr>
   <tr><td>«Мои сайты»</td><td>То же соединение с сайтами из вашего списка, по нажатию.</td></tr>
   <tr><td>Узлы трассировки и её цель</td><td>Трассировка до выбранного вами адреса: служебные пакеты ICMP.</td></tr>
-  <tr><td>DNS (whoami.akamai.net и несуществующие имена)</td><td>Проверка, кто отвечает на DNS-запросы: вопросы уходят тому серверу DNS, которым пользуется iPhone.</td></tr>
+  <tr><td>DNS (whoami.akamai.net и несуществующие имена)</td><td>Проверка, кто отвечает на DNS-запросы, частично и в осмотре: вопросы уходят тому серверу DNS, которым пользуется iPhone.</td></tr>
   <tr><td>Карты Apple</td><td>Карта трассировки (Pro): участок карты, который вы смотрите.</td></tr>
   <tr><td>NVD, база уязвимостей США (nist.gov)</td><td>Известные уязвимости устройства, только по вашей команде: его модель, названия и версии программ, которые вы видите до отправки, и ваш IP-адрес. Адрес устройства и ваше название для него не отправляются.</td></tr>
   <tr><td>veilixlab.com, сайт разработчика</td><td>Прошивка для сенсора Wi-Fi, только когда вы проверяете новую: IP-адрес и тип платы.</td></tr>
