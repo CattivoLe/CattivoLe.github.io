@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Veilix: support</title>
-<meta name="description" content="Veilix support: sending a picture so the message arrives, photos and voice notes, Veilix Pro, why data is not found, wrong password, iPhone and Android compatibility, installing the APK.">
+<meta name="description" content="Veilix support: sending a picture so the message arrives, contacts and key exchange, cleaning photos, voice notes, Veilix Pro, why data is not found, wrong password, iPhone and Android compatibility, installing the APK.">
 <link rel="stylesheet" href="../style.css">
 <link rel="stylesheet" href="page.css">
 <link rel="icon" href="icon.png">
@@ -35,6 +35,25 @@
 <p><strong>Veilix says the image was compressed and can't hold a message.</strong><br>The image arrived as JPEG or HEIC, so it was recompressed on the way. Ask the sender for the original as a file or a ZIP. You can still hide your own message in such an image: the result is always saved as PNG.</p>
 <p><strong>Can I hide a file instead of text?</strong><br>Yes, any file: the File button under the message. The indicator under the message shows how much fits. The Image size setting and compression give you more room.</p>
 
+<p><strong>The recipient doesn't have Veilix.</strong><br>Tap “Recipient doesn't have Veilix?” after embedding, or Invite to Veilix in Contacts: there's a code to scan and a link, <a href="https://veilixlab.com/get">veilixlab.com/get</a>. Send the invitation ahead of time or in another chat. Next to the image it gives away that something is hidden there.</p>
+
+<h2>Contacts</h2>
+<p><strong>How do I add a contact?</strong><br>Meet in person and open Contacts on both phones. One phone shows a code; the other scans it and shows one back. When both show the same 12 digits, save the contact. Both of you need Veilix 2.2 or later.</p>
+<p><strong>The numbers don't match.</strong><br>Tap “They don't match” on both phones and start again, scanning the code straight from the other screen. If they differ again, someone may be interfering: use a password instead.</p>
+<p><strong>Can we exchange codes remotely?</strong><br>It's made for meeting in person. A code sent through a chat could be swapped on the way, and only the digits would show it. If you do it on a video call, read all 12 digits to each other out loud.</p>
+<p><strong>How do I read an image from a contact?</strong><br>Open it in Veilix, choose Contact instead of Password and tap Decrypt. Veilix tries every contact, so there's no need to choose one. You can open images you made for a contact the same way.</p>
+<p><strong>“No contact matched, or this image has nothing in it”.</strong><br>The image may be for someone else, protected with a password, or changed on the way. It also happens if either of you deleted the contact or changed phones after the exchange: exchange keys again and ask for the image once more.</p>
+<p><strong>I have a new phone.</strong><br>Contacts don't move with a backup, so exchange keys again. Images made for the old keys won't open on the new phone: open the ones you need before you switch.</p>
+<p><strong>My contacts are gone.</strong><br>The phone erases them when its screen lock is turned off. They're also gone after Veilix is deleted and installed again. Nobody can bring them back: exchange keys again.</p>
+<p><strong>I forgot the contacts password.</strong><br>It can't be recovered. “Forgot it? Erase contacts” lets you start over with an empty list.</p>
+<p><strong>What is Protection from coercion?</strong><br>Two optional passwords. The contacts password is asked for after the phone's own unlock. The wipe password, typed in its place or in the password field when decrypting, erases all contacts and everything open, and Veilix answers as usual. It doesn't touch images in your gallery and chats, or the other person's phone.</p>
+
+<h2>Cleaning photos</h2>
+<p><strong>What does it remove?</strong><br>The location, date, camera model and other data written in the file. What's visible in the picture stays. The original doesn't change.</p>
+<p><strong>Does quality suffer?</strong><br>Usually not: most photos are cleaned without recompressing. Some formats have to be saved again, and then Veilix says so.</p>
+<p><strong>Android: Veilix found no location, but the photo has one.</strong><br>Android may hide the location from apps, and Veilix says when that's possible. The clean copy has no location either way.</p>
+<p><strong>Can I clean an image with a hidden message?</strong><br>Better not: saving it again can destroy the message, and Veilix can't tell that one is there.</p>
+
 <h2>Photos and voice notes</h2>
 <p><strong>How do I hide a photo?</strong><br>Use the Photo button under the message. A photo rarely fits as it is, so Veilix re-encodes it: choose the size and quality, or tap Fit to get the best that fits. Location and other metadata are removed. The recipient sees the photo as soon as it's decrypted.</p>
 <p><strong>How long can a voice note be?</strong><br>It depends on the picture: an ordinary photo holds a few minutes. Before recording, Veilix shows how long fits and how long stays hard to detect, and recording stops by itself when the picture is full. The shorter the note, the harder it is to notice the image was changed.</p>
@@ -43,11 +62,11 @@
 <p><strong>Pro is gone on my new iPhone.</strong><br>Tap Voice, then Restore purchases. Use the same Apple ID you bought it with.</p>
 
 <h2>Reading</h2>
-<p><strong>I opened the image and Veilix doesn't say "Hidden data detected".</strong><br>That's by design: a password-protected image has no marker to recognise it by. Enter the password and tap Decrypt, and the badge and the hidden contents appear. Right on opening, "Hidden data detected" shows only for images without a password.</p>
+<p><strong>I opened the image and Veilix doesn't say "Hidden data detected".</strong><br>That's by design: a protected image has no marker to recognise it by. Enter the password or choose Contact and tap Decrypt, and the badge and the hidden contents appear. Right on opening, "Hidden data detected" shows only for images without protection.</p>
 <p><strong>"Wrong password or data is corrupted".</strong><br>Check the keyboard layout, capitals and spaces: the eye button shows the password. If the password is right, the image was most likely changed on the way — ask for it as a file or a ZIP.</p>
 <p><strong>"Too many attempts".</strong><br>After a few wrong passwords Veilix pauses, and the pause grows with each mistake. The counter belongs to one image and is forgotten after an hour without errors. Restarting the app doesn't lift the pause.</p>
 <p><strong>I forgot the password.</strong><br>Nobody can recover it, us included: the key comes only from the password and isn't stored anywhere. Without the password the message is lost.</p>
-<p><strong>An image from an older version.</strong><br>Images made with Veilix 1.0 open in newer versions as before. Password-protected images from Veilix 1.1 open only in 1.1 or later, so ask the recipient to update. Photos and voice notes from Veilix 2.0 open in older versions as an ordinary file you can save.</p>
+<p><strong>An image from an older version.</strong><br>Images made with Veilix 1.0 open in newer versions as before. Password-protected images from Veilix 1.1 open only in 1.1 or later, so ask the recipient to update. Photos and voice notes from Veilix 2.0 open in older versions as an ordinary file you can save. Images made for a contact open only in Veilix 2.2 or later; older versions say the password is wrong or nothing is there.</p>
 
 <h2>iPhone and Android</h2>
 <p><strong>Do images move between platforms?</strong><br>Yes, both ways. One exception: Android can't yet unpack the LZFSE and LZMA compression offered by the iOS version. When sending to Android, choose "Zlib (Deflate)" or "No compression" in the settings.</p>
@@ -61,8 +80,9 @@
 <p><strong>How do I get updates?</strong><br>Add <code>github.com/CattivoLe/Veilix</code> to <a href="https://github.com/ImranR98/Obtainium">Obtainium</a>, which checks for new releases for you. Or watch the repository's releases on GitHub: Watch → Custom → Releases.</p>
 
 <h2>Security</h2>
-<p><strong>Can anyone tell an image holds something?</strong><br>The message can't be read without the password, and there's no simple sign to recognise the image by. But specialized statistical analysis may notice that the image was altered, especially when it holds a lot of data. The smaller the message and the larger the photo, the harder it is to spot. Don't use a photo that's already published somewhere: comparing it with the original shows the difference.</p>
-<p><strong>How strong does the password need to be?</strong><br>The password is the only protection. Anyone with the image can try passwords on their own computer, and the pause after mistakes applies only inside Veilix. Use the password generator (the Generate password button) or a long phrase of several random words.</p>
+<p><strong>Can anyone tell an image holds something?</strong><br>The message can't be read without the password or the contact's key, and there's no simple sign to recognise the image by. But specialized statistical analysis may notice that the image was altered, especially when it holds a lot of data. The smaller the message and the larger the photo, the harder it is to spot. Don't use a photo that's already published somewhere: comparing it with the original shows the difference.</p>
+<p><strong>How strong does the password need to be?</strong><br>For an image with a password, the password is the only protection. Anyone with the image can try passwords on their own computer, and the pause after mistakes applies only inside Veilix. Use the password generator (the Generate password button) or a long phrase of several random words.</p>
+<p><strong>What's safer, a password or a contact?</strong><br>A contact's key is long and random, so it can't be guessed. But anyone who can unlock your phone can open your contacts, unless you set a contacts password. Keep what matters most under a strong password.</p>
 </section>
 
 <section id="ru" lang="ru">
@@ -84,6 +104,25 @@
 <p><strong>Veilix говорит, что картинку сжали и сообщения в ней быть не может.</strong><br>Картинка пришла в JPEG или HEIC, то есть её пережали по дороге. Попросите отправителя прислать оригинал файлом или ZIP. Спрятать в такую картинку своё сообщение можно: результат всё равно сохраняется в PNG.</p>
 <p><strong>Можно спрятать файл, а не текст?</strong><br>Да, любой файл: кнопка «Файл» под сообщением. Сколько поместится, показывает индикатор под сообщением. Больше места даёт настройка «Размер картинки» и сжатие.</p>
 
+<p><strong>У получателя нет Veilix.</strong><br>Нажмите «У получателя нет Veilix?» после встраивания или «Пригласить в Veilix» в «Контактах»: там код для сканирования и ссылка <a href="https://veilixlab.com/get">veilixlab.com/get</a>. Отправляйте приглашение заранее или в другом чате: рядом с картинкой оно выдаёт, что в ней что-то спрятано.</p>
+
+<h2>Контакты</h2>
+<p><strong>Как добавить контакт?</strong><br>Встретьтесь и откройте «Контакты» на обоих телефонах. Один показывает код, другой сканирует его и показывает свой. Когда на обоих одинаковые 12 цифр, сохраните контакт. У обоих должен быть Veilix 2.2 или новее.</p>
+<p><strong>Цифры не совпадают.</strong><br>Нажмите «Не совпадают» на обоих телефонах и начните заново, сканируя код прямо с экрана другого телефона. Если цифры снова разные, возможно, кто-то вмешивается: пользуйтесь паролем.</p>
+<p><strong>Можно обменяться кодами на расстоянии?</strong><br>Обмен рассчитан на личную встречу. Код, отправленный через чат, могут подменить по дороге, и заметить это можно только по цифрам. Если делаете это по видеосвязи, прочитайте друг другу вслух все 12 цифр.</p>
+<p><strong>Как прочитать картинку от контакта?</strong><br>Откройте её в Veilix, выберите «Контакт» вместо «Пароль» и нажмите «Расшифровать». Veilix проверит все контакты, выбирать никого не нужно. Так же открываются картинки, которые вы сами сделали для контакта.</p>
+<p><strong>«Ни один контакт не подошёл, или в картинке ничего нет».</strong><br>Возможно, картинка сделана для другого, закрыта паролем или изменилась по дороге. Так бывает и если кто-то из вас удалил контакт или сменил телефон после обмена: обменяйтесь ключами снова и попросите прислать картинку ещё раз.</p>
+<p><strong>У меня новый телефон.</strong><br>Контакты не переносятся с резервной копией, поэтому обменяйтесь ключами заново. Картинки для старых ключей на новом телефоне не откроются: откройте нужные до переезда.</p>
+<p><strong>Контакты пропали.</strong><br>Телефон стирает их, если отключить блокировку экрана. Пропадают они и после удаления и новой установки Veilix. Вернуть их нельзя, нужно обменяться ключами снова.</p>
+<p><strong>Забыл пароль на контакты.</strong><br>Восстановить его нельзя. Кнопка «Забыли? Стереть контакты» позволит начать с пустого списка.</p>
+<p><strong>Что такое «Защита от принуждения»?</strong><br>Два необязательных пароля. Пароль на контакты спрашивается после проверки телефона. Пароль стирания вводят вместо него или в поле пароля при расшифровке: он стирает все контакты и всё открытое, а Veilix отвечает как обычно. Картинки в галерее и чатах и чужой телефон он не затрагивает.</p>
+
+<h2>Очистка фото</h2>
+<p><strong>Что удаляется?</strong><br>Место, дата, модель камеры и другие данные, записанные в файле. То, что видно на снимке, остаётся. Оригинал не меняется.</p>
+<p><strong>Страдает ли качество?</strong><br>Обычно нет: большинство фото очищается без пересжатия. Некоторые форматы приходится сохранять заново, и тогда Veilix об этом скажет.</p>
+<p><strong>Android: Veilix не нашёл место, хотя оно в фото есть.</strong><br>Android может скрывать место от приложений, и Veilix предупреждает, когда это возможно. В чистой копии места нет в любом случае.</p>
+<p><strong>Можно очистить картинку со спрятанным сообщением?</strong><br>Лучше не надо: повторное сохранение может уничтожить сообщение, а узнать такую картинку Veilix не может.</p>
+
 <h2>Фото и голосовые заметки</h2>
 <p><strong>Как спрятать фото?</strong><br>Кнопка «Фото» под сообщением. Фото почти никогда не помещается как есть, поэтому Veilix пересжимает его: выберите размер и качество или нажмите «Подогнать» — подберётся лучшее, что поместится. Геопозиция и другие метаданные удаляются. Получатель увидит фото сразу после расшифровки.</p>
 <p><strong>Сколько длится голосовая заметка?</strong><br>Зависит от картинки: на обычном фото помещается несколько минут. До записи Veilix показывает, сколько поместится и сколько останется незаметным, а когда место кончается, запись останавливается сама. Чем короче заметка, тем труднее заметить, что картинку меняли.</p>
@@ -92,11 +131,11 @@
 <p><strong>Pro пропал на новом iPhone.</strong><br>Откройте «Голос» и нажмите «Восстановить покупки». Нужен тот же Apple ID, на котором была покупка.</p>
 
 <h2>Чтение</h2>
-<p><strong>Открыл картинку, а Veilix не пишет «Обнаружены скрытые данные».</strong><br>Так и задумано: в картинке с паролем нет метки, по которой её можно узнать. Введите пароль и нажмите «Расшифровать» — после этого появятся отметка и скрытое содержимое. Сразу при открытии «Обнаружены скрытые данные» показывается только для картинок без пароля.</p>
+<p><strong>Открыл картинку, а Veilix не пишет «Обнаружены скрытые данные».</strong><br>Так и задумано: в защищённой картинке нет метки, по которой её можно узнать. Введите пароль или выберите «Контакт» и нажмите «Расшифровать» — после этого появятся отметка и скрытое содержимое. Сразу при открытии «Обнаружены скрытые данные» показывается только для картинок без защиты.</p>
 <p><strong>«Неверный пароль или данные повреждены».</strong><br>Проверьте раскладку, регистр и пробелы: кнопкой с глазом пароль можно показать. Если пароль точно верный, картинку, скорее всего, изменили по дороге — попросите прислать её файлом или ZIP.</p>
 <p><strong>«Слишком много попыток».</strong><br>После нескольких неверных паролей Veilix делает паузу, и с каждой ошибкой она растёт. Счётчик относится к одной картинке и забывается через час без ошибок. Перезапуск приложения паузу не снимает.</p>
 <p><strong>Забыл пароль.</strong><br>Восстановить его нельзя ни нам, ни кому-то ещё: ключ получается только из пароля и нигде не хранится. Без пароля сообщение потеряно.</p>
-<p><strong>Картинка из старой версии.</strong><br>Картинки, сделанные в Veilix 1.0, открываются в новых версиях как раньше. Картинки с паролем из Veilix 1.1 открываются только в 1.1 и новее — попросите получателя обновиться. Фото и голосовые заметки из Veilix 2.0 в старых версиях открываются как обычный файл, который можно сохранить.</p>
+<p><strong>Картинка из старой версии.</strong><br>Картинки, сделанные в Veilix 1.0, открываются в новых версиях как раньше. Картинки с паролем из Veilix 1.1 открываются только в 1.1 и новее — попросите получателя обновиться. Фото и голосовые заметки из Veilix 2.0 в старых версиях открываются как обычный файл, который можно сохранить. Картинки для контакта открываются только в Veilix 2.2 и новее: старые версии пишут, что пароль неверный или в картинке ничего нет.</p>
 
 <h2>iPhone и Android</h2>
 <p><strong>Картинки переходят между платформами?</strong><br>Да, в обе стороны. Одно исключение: на Android пока нельзя распаковать сжатие LZFSE и LZMA, которые есть в iOS-версии. Если отправляете на Android, выберите в настройках сжатие «Zlib (Deflate)» или «Без сжатия».</p>
@@ -110,8 +149,9 @@
 <p><strong>Как получать обновления?</strong><br>Добавьте <code>github.com/CattivoLe/Veilix</code> в <a href="https://github.com/ImranR98/Obtainium">Obtainium</a> — он сам проверяет новые релизы. Или подпишитесь на релизы в GitHub: Watch → Custom → Releases.</p>
 
 <h2>Безопасность</h2>
-<p><strong>Можно ли понять, что в картинке что-то спрятано?</strong><br>Прочитать сообщение без пароля нельзя, и простого признака, по которому картинку можно узнать, нет. Но специальный статистический анализ может заметить, что картинку меняли, особенно если данных много. Чем меньше сообщение и больше фото, тем труднее это заметить. Не используйте фото, которое уже где-то опубликовано: сравнение с оригиналом покажет разницу.</p>
-<p><strong>Насколько надёжен пароль?</strong><br>Пароль — единственная защита. Любой, у кого есть картинка, может перебирать пароли на своём компьютере, а пауза после ошибок действует только внутри Veilix. Используйте генератор паролей (кнопка «Создать пароль») или длинную фразу из нескольких случайных слов.</p>
+<p><strong>Можно ли понять, что в картинке что-то спрятано?</strong><br>Прочитать сообщение без пароля или ключа контакта нельзя, и простого признака, по которому картинку можно узнать, нет. Но специальный статистический анализ может заметить, что картинку меняли, особенно если данных много. Чем меньше сообщение и больше фото, тем труднее это заметить. Не используйте фото, которое уже где-то опубликовано: сравнение с оригиналом покажет разницу.</p>
+<p><strong>Насколько надёжен пароль?</strong><br>У картинки с паролем он — единственная защита. Любой, у кого есть картинка, может перебирать пароли на своём компьютере, а пауза после ошибок действует только внутри Veilix. Используйте генератор паролей (кнопка «Создать пароль») или длинную фразу из нескольких случайных слов.</p>
+<p><strong>Что надёжнее, пароль или контакт?</strong><br>Ключ контакта длинный и случайный, подобрать его нельзя. Но контакты откроет любой, кто может разблокировать ваш телефон, если не задать пароль на контакты. Самое важное закрывайте надёжным паролем.</p>
 </section>
 
 <footer>© 2026 Veilix · <a href="./">О приложении / About</a></footer>

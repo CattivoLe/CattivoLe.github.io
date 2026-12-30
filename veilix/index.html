@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Veilix: secrets inside ordinary photos</title>
-<meta name="description" content="Veilix hides encrypted text, photos, voice notes and files in ordinary photos. Everything stays on your device, with no accounts and no servers. iPhone, iPad and Android, documented format.">
+<meta name="description" content="Veilix hides encrypted text, photos, voice notes and files in ordinary photos. Exchange keys once by QR code and do without passwords. Everything stays on your device, with no accounts and no servers. iPhone, iPad and Android, documented format.">
 <link rel="stylesheet" href="../style.css">
 <link rel="stylesheet" href="page.css">
 <link rel="icon" href="icon.png">
@@ -26,7 +26,7 @@
 </div>
 <ul class="badges"><li>iPhone</li><li>iPad</li><li>Android</li><li>offline</li><li>public source code</li></ul>
 
-<p class="lead">Veilix hides text, a photo, a voice note or a file inside an ordinary photo. The picture looks the same and opens anywhere, and only someone with the password can read what's inside.</p>
+<p class="lead">Veilix hides text, a photo, a voice note or a file inside an ordinary photo. The picture looks the same and opens anywhere, and only the person you meant it for can read what's inside: with a password, or with a key you've exchanged.</p>
 
 <div class="phones">
   <img src="img/iphone-hide-en.jpg" alt="iPhone: a waterfall photo, a message, a generated password and the Embed text button" width="660" height="1434">
@@ -38,10 +38,20 @@
 <h2>How it works</h2>
 <ol>
   <li>Pick a photo from your library or Files, or take a new one.</li>
-  <li>Type a message or add a file, a photo or a voice note, then set a password.</li>
+  <li>Type a message or add a file, a photo or a voice note, then set a password or choose a contact.</li>
   <li>Tap Embed, then send the image as a file or a ZIP.</li>
 </ol>
-<p>The recipient opens it in Veilix, enters the password and reads the message, views the photo or plays the note. Images move between iPhone and Android in both directions.</p>
+<p>The recipient opens it in Veilix, enters the password or confirms it's them, and reads the message, views the photo or plays the note. Images move between iPhone and Android in both directions.</p>
+
+<h2>Contacts instead of passwords</h2>
+<p>Meet once, scan each other's code and compare the 12 digits both phones show. From then on you just choose a contact, and they open the image with their face, finger or phone passcode. Works between iPhone and Android.</p>
+<ul>
+  <li>The codes hold only public keys, so a photo of one gives nothing away. Comparing the digits protects you from someone swapping the codes, so don't skip it.</li>
+  <li>Keys stay on the phone, behind its screen lock and out of backups.</li>
+  <li>An image doesn't show that it was made for a contact.</li>
+  <li>If you want more, add a contacts password, or a wipe password that erases contacts and everything open while Veilix answers as usual.</li>
+</ul>
+<p>If the other person doesn't have Veilix yet, Invite to Veilix gives them a code to scan or a link to open.</p>
 
 <h2>Photos inside photos</h2>
 <p>The Photo button hides one picture inside another. Choose the size and quality yourself, or tap Fit and Veilix picks the best that fits. Location and other metadata are removed before the photo goes in. The recipient sees the hidden photo right away, full screen with a tap.</p>
@@ -50,21 +60,24 @@
 <p>The Voice button records a short note and hides it in a picture under a password. Before recording you see how long a note fits and how long stays hard to detect. The recording is packed tightly and carries no date, and the recipient plays it right in Veilix: the decrypted sound is never written to disk.</p>
 <p class="muted">On iPhone and iPad, recording is part of Veilix Pro, a one-time purchase with no subscription. Listening to notes you receive is free, and if you bought Veilix while it was a paid app, Pro is already yours. On Android, recording is free.</p>
 
+<h2>Clean a photo before sending</h2>
+<p>A photo file can tell where and when it was taken and with what device. Veilix shows what it finds and makes a copy without it, one photo or several at once, in the app or from the share menu. Most photos are cleaned without losing quality, and if one has to be saved again, Veilix tells you. The original doesn't change. What's visible in the picture stays: faces, signs, reflections.</p>
+
 <h2>Privacy</h2>
 <ul>
-  <li>AES-256-GCM or ChaCha20-Poly1305 encryption, with the key derived from the password by PBKDF2 with 600,000 rounds.</li>
-  <li>A password-protected image has no readable marker, header or length. Without the password, even Veilix can't tell it from an ordinary photo.</li>
-  <li>The bits are spread over pixels chosen by the password, and pixels change by ±1 instead of being overwritten.</li>
+  <li>AES-256-GCM or ChaCha20-Poly1305 encryption, with the key derived from the password by PBKDF2 with 600,000 rounds. Contacts agree on their keys by ECDH on the P-256 curve.</li>
+  <li>A protected image has no readable marker, header or length. Without the password or the key, even Veilix can't tell it from an ordinary photo.</li>
+  <li>The bits are spread over pixels chosen by the password or the key, and pixels change by ±1 instead of being overwritten.</li>
   <li>Everything happens on your device, with no account, no servers and no analytics. The Android version doesn't even have internet access.</li>
   <li>Exported images don't carry the original photo's metadata, such as location, and get neutral names like <code>IMG_1234.png</code>.</li>
-  <li>The screen is hidden in the app switcher, and passwords and messages are cleared after a minute in the background.</li>
+  <li>The screen is hidden in the app switcher, and passwords and messages are cleared after a minute in the background. Contacts close at once.</li>
 </ul>
 
 <h2>Made for messengers</h2>
 <p>Messengers recompress photos, and that destroys hidden data. Share as ZIP sends the image untouched, and Veilix opens the ZIP directly, with nothing to unpack. If an image was already compressed on the way, Veilix tells you. On iPhone you can decrypt an image right from the Share menu in Photos, Files or a messenger.</p>
 
 <h2>Android</h2>
-<p>The source code of the Android version is public on GitHub: you can read and check it, but copying it needs permission. A signed APK is in Releases; it needs Android 10 or newer.</p>
+<p>A signed APK is on GitHub in Releases; it needs Android 10 or newer.</p>
 <div class="phones">
   <img src="img/android-voice.jpg" alt="Android: the voice note sheet with playback, length and the share of the image's space" width="450" height="1000">
   <img src="img/android-read.jpg" alt="Android: the image is decrypted and the hidden message appears below it" width="450" height="1000">
@@ -73,14 +86,14 @@
 <p class="muted">Veilix on Android: record a voice note, read what's hidden, the light theme.</p>
 
 <h2>An open format</h2>
-<p>The format is documented byte by byte, with test images to check against. You can write a compatible program from the description and verify that Veilix does what it says. Photos and voice notes travel as ordinary files, so older versions open them too, as files.</p>
+<p>The format is documented byte by byte, with test images to check against. You can write a compatible program from the description and verify that Veilix does what it says. The source code of both apps is public on GitHub too: you can read and check it, but copying it needs permission. Photos and voice notes travel as ordinary files, so older versions open them too, as files.</p>
 
 <h2>Languages and themes</h2>
 <p>Veilix speaks English, Russian, Serbian, Japanese and Simplified Chinese. Light and dark themes follow your system setting.</p>
 
 <div class="note">
-  <p><strong>There is no password recovery.</strong> If the password is lost, the message is lost too.</p>
-  <p>The password protects the contents. Specialized statistical analysis may still reveal that an image was altered, especially when it holds a lot of data, so hide no more than you need.</p>
+  <p><strong>There is no password recovery.</strong> If the password is lost, the message is lost too. Contacts don't move to a new phone either: exchange keys again, and open the images you need before you switch.</p>
+  <p>Encryption protects the contents. Specialized statistical analysis may still reveal that an image was altered, especially when it holds a lot of data, so hide no more than you need.</p>
 </div>
 
 <ul class="links">
@@ -104,7 +117,7 @@
 </div>
 <ul class="badges"><li>iPhone</li><li>iPad</li><li>Android</li><li>без сети</li><li>код можно посмотреть</li></ul>
 
-<p class="lead">Veilix прячет текст, фото, голосовую заметку или файл в обычной фотографии. Картинка выглядит как прежде и открывается где угодно, а прочитать скрытое может только тот, у кого есть пароль.</p>
+<p class="lead">Veilix прячет текст, фото, голосовую заметку или файл в обычной фотографии. Картинка выглядит как прежде и открывается где угодно, а прочитать скрытое может только тот, кому вы его отправили: по паролю или по ключу, которым вы обменялись.</p>
 
 <div class="phones">
   <img src="img/iphone-hide-ru.jpg" alt="iPhone: фото водопада, сообщение, сгенерированный пароль и кнопка «Внедрить текст»" width="660" height="1434">
@@ -116,10 +129,20 @@
 <h2>Как это работает</h2>
 <ol>
   <li>Выберите фото из галереи или «Файлов» либо сделайте новое.</li>
-  <li>Введите сообщение или добавьте файл, фото или голосовую заметку и задайте пароль.</li>
+  <li>Введите сообщение или добавьте файл, фото или голосовую заметку, а затем задайте пароль или выберите контакт.</li>
   <li>Нажмите «Внедрить» и отправьте картинку файлом или как ZIP.</li>
 </ol>
-<p>Получатель открывает картинку в Veilix, вводит пароль и читает сообщение, смотрит фото или слушает заметку. Картинки переходят между iPhone и Android в обе стороны.</p>
+<p>Получатель открывает картинку в Veilix, вводит пароль или подтверждает, что это он, и читает сообщение, смотрит фото или слушает заметку. Картинки переходят между iPhone и Android в обе стороны.</p>
+
+<h2>Контакты вместо паролей</h2>
+<p>Встретьтесь один раз, отсканируйте коды друг друга и сравните 12 цифр на обоих телефонах. Дальше достаточно выбрать контакт, а он откроет картинку по лицу, отпечатку или коду телефона. Работает между iPhone и Android.</p>
+<ul>
+  <li>В кодах только открытые ключи, поэтому снимок кода ничего не выдаёт. Сравнение цифр защищает от подмены кодов, не пропускайте его.</li>
+  <li>Ключи хранятся на телефоне под блокировкой экрана и не попадают в резервные копии.</li>
+  <li>По картинке не видно, что она сделана для контакта.</li>
+  <li>При желании можно добавить пароль на контакты или пароль стирания: он стирает контакты и всё открытое, а Veilix отвечает как обычно.</li>
+</ul>
+<p>Если у собеседника ещё нет Veilix, «Пригласить в Veilix» даст ему код для сканирования или ссылку.</p>
 
 <h2>Фото внутри фото</h2>
 <p>Кнопка «Фото» прячет одну картинку внутри другой. Размер и качество можно выбрать самому или нажать «Подогнать», и Veilix подберёт лучшее, что поместится. Геопозиция и другие метаданные удаляются до того, как фото попадёт в картинку. Получатель сразу видит спрятанное фото, на весь экран — по касанию.</p>
@@ -128,21 +151,24 @@
 <p>Кнопка «Голос» записывает короткую заметку и прячет её в картинку под паролем. До записи видно, сколько поместится и сколько останется незаметным. Запись упаковывается плотно и не несёт даты, а получатель слушает её прямо в Veilix: расшифрованный звук не записывается на диск.</p>
 <p class="muted">На iPhone и iPad запись открывает Veilix Pro — разовая покупка без подписки. Слушать полученные заметки можно бесплатно, а тем, кто купил Veilix, пока оно было платным, Pro уже доступен. На Android запись бесплатна.</p>
 
+<h2>Очистка фото перед отправкой</h2>
+<p>Файл фото может рассказать, где, когда и на что его сняли. Veilix покажет, что нашёл, и сделает копию без этих данных: для одного фото или сразу для нескольких, в приложении или через меню «Поделиться». Большинство фото очищается без потери качества, а если снимок пришлось сохранить заново, Veilix об этом скажет. Оригинал не меняется. То, что видно на снимке, остаётся: лица, вывески, отражения.</p>
+
 <h2>Приватность</h2>
 <ul>
-  <li>Шифрование AES-256-GCM или ChaCha20-Poly1305, ключ из пароля через PBKDF2 с 600 000 раундов.</li>
-  <li>В картинке с паролем нет метки, заголовка и длины, которые можно прочитать. Без пароля даже Veilix не отличит её от обычного фото.</li>
-  <li>Биты разбросаны по пикселям, которые выбирает пароль, и пиксели меняются на ±1, а не перезаписываются.</li>
+  <li>Шифрование AES-256-GCM или ChaCha20-Poly1305, ключ из пароля через PBKDF2 с 600 000 раундов. Контакты договариваются о ключах через ECDH на кривой P-256.</li>
+  <li>В защищённой картинке нет метки, заголовка и длины, которые можно прочитать. Без пароля или ключа даже Veilix не отличит её от обычного фото.</li>
+  <li>Биты разбросаны по пикселям, которые выбирает пароль или ключ, и пиксели меняются на ±1, а не перезаписываются.</li>
   <li>Всё происходит на устройстве: без аккаунта, серверов и аналитики. У Android-версии вообще нет доступа в интернет.</li>
   <li>Экспортированная картинка не несёт метаданных исходного фото, например геопозиции, и получает нейтральное имя вроде <code>IMG_1234.png</code>.</li>
-  <li>Экран скрыт в переключателе приложений, а пароли и сообщения стираются после минуты в фоне.</li>
+  <li>Экран скрыт в переключателе приложений, а пароли и сообщения стираются после минуты в фоне. Контакты закрываются сразу.</li>
 </ul>
 
 <h2>Для мессенджеров</h2>
 <p>Мессенджеры пережимают фото, и это уничтожает скрытые данные. Кнопка «Отправить как ZIP» передаёт картинку без изменений, а Veilix открывает архив сразу, распаковывать ничего не нужно. Если картинку уже сжали по дороге, Veilix скажет об этом. На iPhone картинку можно расшифровать прямо из меню «Поделиться» в «Фото», «Файлах» или мессенджере.</p>
 
 <h2>Android</h2>
-<p>Исходный код Android-версии лежит на GitHub: его можно читать и проверять, а копировать только с разрешения. Подписанный APK лежит в Releases, нужен Android 10 или новее.</p>
+<p>Подписанный APK лежит на GitHub в Releases, нужен Android 10 или новее.</p>
 <div class="phones">
   <img src="img/android-voice.jpg" alt="Android: лист голосовой заметки с прослушиванием, длительностью и долей места в картинке" width="450" height="1000">
   <img src="img/android-read.jpg" alt="Android: картинка расшифрована, под ней скрытое сообщение" width="450" height="1000">
@@ -151,14 +177,14 @@
 <p class="muted">Veilix на Android: записать голосовую заметку, прочитать скрытое, светлая тема.</p>
 
 <h2>Открытый формат</h2>
-<p>Формат описан побайтно, с тестовыми картинками для проверки. По описанию можно написать совместимую программу и проверить, что Veilix делает именно то, что обещает. Фото и голосовые заметки едут обычными файлами, поэтому старые версии тоже их открывают — как файл.</p>
+<p>Формат описан побайтно, с тестовыми картинками для проверки. По описанию можно написать совместимую программу и проверить, что Veilix делает именно то, что обещает. Исходный код обеих версий тоже лежит на GitHub: его можно читать и проверять, а копировать только с разрешения. Фото и голосовые заметки едут обычными файлами, поэтому старые версии тоже их открывают — как файл.</p>
 
 <h2>Языки и темы</h2>
 <p>Veilix говорит по-английски, по-русски, по-сербски, по-японски и по-китайски (упрощённое письмо). Светлая и тёмная темы следуют настройке системы.</p>
 
 <div class="note">
-  <p><strong>Восстановить пароль нельзя.</strong> Если он потерян, сообщение тоже потеряно.</p>
-  <p>Пароль защищает содержимое. Специальный статистический анализ всё же может показать, что картинка изменена, особенно если данных много, поэтому прячьте не больше, чем нужно.</p>
+  <p><strong>Восстановить пароль нельзя.</strong> Если он потерян, сообщение тоже потеряно. На новый телефон не переносятся и контакты: ключами нужно обменяться заново, а нужные картинки открыть до переезда.</p>
+  <p>Шифрование защищает содержимое. Специальный статистический анализ всё же может показать, что картинка изменена, особенно если данных много, поэтому прячьте не больше, чем нужно.</p>
 </div>
 
 <ul class="links">
