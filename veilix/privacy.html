@@ -18,8 +18,8 @@
 
 <section id="en" lang="en">
 <h1>Privacy Policy</h1>
-<p class="lead">In short: Veilix collects no data about you and doesn't go online. Messages, files and passwords are processed only on your device and don't leave it unless you send them yourself.</p>
-<p class="muted">Effective December 8, 2026 (Veilix 2.0). Covers the Veilix app (Veilix Secure on the App Store) for iPhone and iPad, including its Share extension, and Veilix for Android.</p>
+<p class="lead">In short: Veilix collects no data about you and doesn't go online. Messages, files, passwords and the keys shared with your contacts are processed only on your device. Messages and files leave it only when you send them yourself.</p>
+<p class="muted">Text of December 30, 2026, in force from the release of Veilix 2.2. Covers the Veilix app (Veilix Secure on the App Store) for iPhone and iPad, including its Share and Clean Photo extensions, and Veilix for Android.</p>
 
 <h2>What we don't do</h2>
 <ul>
@@ -29,31 +29,46 @@
 </ul>
 
 <h2>Network</h2>
-<p>Veilix doesn't connect to the internet. The iOS version makes no network requests, and the Android version has no network permission, so the system won't let it online. The Android code is public, so you can <a href="https://github.com/CattivoLe/Veilix">check this</a>. On iPhone and iPad, a Veilix Pro purchase is handled by the App Store itself, not by the app.</p>
+<p>Veilix doesn't connect to the internet. The iOS version makes no network requests, and the Android version has no network permission, so the system won't let it online. The code of both is public, so you can <a href="https://github.com/CattivoLe/Veilix">check this</a>. On iPhone and iPad, a Veilix Pro purchase is handled by the App Store itself, not by the app.</p>
 
 <h2>Messages, files and passwords</h2>
-<p>The text you hide, attached files, photos and voice notes, passwords and everything decrypted are kept only in memory while the app is open. They are never written to disk, with one exception for recording, described below. A decrypted photo is shown and a voice note is played straight from memory. If Veilix stays in the background for more than a minute, all of it is cleared. Veilix's screen is hidden in the app switcher.</p>
+<p>The text you hide, attached files, photos and voice notes, passwords and everything decrypted are kept only in memory while the app is open. They are never written to disk, except while a voice note is being recorded and while a file you export is being sent; both are described below. A decrypted photo is shown and a voice note is played straight from memory. If Veilix stays in the background for more than a minute, all of it is cleared. Veilix's screen is hidden in the app switcher.</p>
+
+<h2>Contacts</h2>
+<p>Contacts are optional. Two people scan each other's code once, and after that they open each other's pictures without a password. These are contacts inside Veilix: the app doesn't read your phone's address book.</p>
+<ul>
+  <li><strong>What is stored:</strong> the name you type for a person and two keys shared with them. The other person isn't told the name you gave them. Nothing about when or how often you write to each other is kept.</li>
+  <li><strong>Where:</strong> only on this device, encrypted, in the Keychain on iPhone and iPad and behind an Android Keystore key on Android. They open after your face, finger or the phone's passcode, and close as soon as you leave Veilix. The check is done by the system; Veilix learns only whether it passed and never sees your face or fingerprint data.</li>
+  <li><strong>The codes</strong> hold one-time public keys and nothing about you. The camera picture is used only to read the code and isn't saved.</li>
+  <li><strong>Backups:</strong> contacts are not included in them and don't move to a new phone. If you turn off the screen lock, they are erased.</li>
+  <li><strong>Protection from coercion:</strong> you can set a contacts password and a wipe password. The passwords themselves are not stored. Veilix always keeps a check value for the wipe password, made of random bytes if you haven't set one, so the value doesn't show whether there is one.</li>
+</ul>
 
 <h2>What stays on the device</h2>
 <ul>
   <li><strong>Settings:</strong> the image size, the last size and quality used for an attached photo, whether to show the "Send as a file" reminder, and whether you've finished the app tour (iPhone and iPad).</li>
-  <li><strong>The wrong-password counter:</strong> how many mistakes there were, when the last one was, and until when the pause lasts. So that the counter belongs to one image, it is stored with that image's salt — 16 random bytes taken from the image. Neither the image nor the password is saved. The counter is forgotten after an hour without errors.</li>
-  <li><strong>Temporary files:</strong> a finished image or ZIP sits in the app's temporary folder while you send it, and is deleted afterwards or on the next launch. On Android a camera shot also goes to the app's temporary folder, which the system clears on its own.</li>
+  <li><strong>The wrong-password counter:</strong> how many mistakes there were, when the last one was, and until when the pause lasts. So that the counter belongs to one image, it is stored with that image's salt — 16 random bytes taken from the image. Neither the image nor the password is saved. A separate counter for the contacts password isn't tied to any image. The counters are forgotten after an hour without errors.</li>
+  <li><strong>Rating request (iPhone and iPad):</strong> how many times you've sent or read a picture, counted only up to three, and the version in which the app last asked for a rating. The request is shown by the App Store, and Veilix doesn't learn your answer.</li>
+  <li><strong>Temporary files:</strong> a finished image or ZIP sits in the app's temporary folder while you send it, and is deleted afterwards or on the next launch. Photos you clean are kept there as working copies until you close that screen. On Android a camera shot also goes to the app's temporary folder, which the system clears on its own.</li>
   <li><strong>Voice recording:</strong> while you record a note, the sound goes to a temporary file in the app. When recording stops, the file is read into memory and deleted at once; if the app closes mid-recording, the leftover is deleted on the next launch or by the system.</li>
 </ul>
-<p>On Android, app data is excluded from cloud backup and device-to-device transfer. On iPhone and iPad, the settings and the counter are part of the device backup, like any app's settings. They contain no messages or passwords. Deleting the app deletes all of the above.</p>
+<p>On Android, app data is excluded from cloud backup and device-to-device transfer. On iPhone and iPad, only the settings are part of the device backup, like any app's settings; they contain no messages or passwords. The wrong-password counter stays out of backups starting with version 2.2; in 2.0.1 and earlier it was included.</p>
+<p>Deleting the app deletes all of this. One exception on iPhone and iPad: the system may keep the protected Keychain entries, contacts included, after the app is gone. Other apps can't read them, and Veilix erases them when it's first opened after being installed again. To leave nothing behind, delete your contacts in Veilix before deleting the app.</p>
 
 <h2>Photos and files</h2>
-<p>Veilix sees only the photos and files you pick yourself in the system picker. The app doesn't ask for access to your whole library. A finished image is saved where you choose: on iPhone through the Share menu or to Files, on Android to Downloads/Veilix.</p>
+<p>Veilix sees only the photos and files you pick yourself in the system picker. The app doesn't ask to see your library. A finished image is saved where you choose: on iPhone through the Share menu or to Files, on Android to Downloads/Veilix.</p>
 <p>A finished image is rebuilt from its pixels, so the original photo's metadata — location, camera model, date taken — doesn't carry over. It gets a neutral name like <code>IMG_1234.png</code>. A photo you hide inside is re-encoded as JPEG without metadata too, and a voice note is packed without its recording date.</p>
+<p><strong>Clean photo before sending</strong> reads what a photo's file gives away, such as the location, date and camera, shows it to you and makes a copy without it. This happens on your device, what was found isn't stored, and the original isn't changed. You share the copy or save it yourself.</p>
 
 <h2>Permissions</h2>
 <table>
   <tr><th>Permission</th><th>Why</th></tr>
-  <tr><td>Camera</td><td>Take a photo to hide your message in. Asked for only when you choose Take a photo.</td></tr>
+  <tr><td>Camera</td><td>Take a photo to hide your message in, and scan another person's code when you exchange keys. Asked for only when you do one of these.</td></tr>
   <tr><td>Microphone</td><td>Record a voice note to hide in a picture. Asked for the first time you record, and used only while recording.</td></tr>
+  <tr><td>Face ID (iPhone and iPad)</td><td>Check that it's you before opening contacts.</td></tr>
+  <tr><td>Adding to Photos (iPhone and iPad)</td><td>Save a clean copy or an extracted image to Photos when you ask. This lets the app add photos, not see the ones you have.</td></tr>
 </table>
-<p>Veilix asks for no other permissions: no location, contacts or network.</p>
+<p>Veilix asks for no other permissions: no location, address book or network.</p>
 
 <h2>Clipboard</h2>
 <p>Copied passwords and messages stay on this device and are removed from the clipboard after a minute. On iPhone and iPad they aren't passed to your other devices through Universal Clipboard; on Android they are marked as sensitive and hidden from the clipboard preview.</p>
@@ -63,6 +78,8 @@
   <li><strong>The image or ZIP</strong> you export or send through the Share menu. Where it goes is up to you.</li>
   <li><strong>An extracted file</strong> you save.</li>
   <li><strong>Text</strong> you copy.</li>
+  <li><strong>A clean copy</strong> of a photo you share.</li>
+  <li><strong>An invitation:</strong> a short message with the link <code>veilixlab.com/get</code>. It's the same for everyone and says nothing about you or your contacts. The page opens in the other person's browser. Our site counts visits without cookies or IP addresses: it records the page, the site the visitor came from and a random browser number that changes every 30 days.</li>
 </ul>
 
 <h2>Purchases and download</h2>
@@ -81,8 +98,8 @@
 
 <section id="ru" lang="ru">
 <h1>Политика конфиденциальности</h1>
-<p class="lead">Коротко: Veilix не собирает данные о вас и не выходит в интернет. Сообщения, файлы и пароли обрабатываются только на вашем устройстве и не покидают его, пока вы сами их не отправите.</p>
-<p class="muted">Действует с 8 декабря 2026 года (Veilix 2.0). Относится к приложению Veilix (в App Store — Veilix Secure) для iPhone и iPad, включая его расширение для меню «Поделиться», и к Veilix для Android.</p>
+<p class="lead">Коротко: Veilix не собирает данные о вас и не выходит в интернет. Сообщения, файлы, пароли и ключи, общие с вашими контактами, обрабатываются только на вашем устройстве. Сообщения и файлы покидают его, только когда вы сами их отправите.</p>
+<p class="muted">Текст от 30 декабря 2026 года, действует с выхода Veilix 2.2. Относится к приложению Veilix (в App Store — Veilix Secure) для iPhone и iPad, включая расширения «Поделиться» и «Очистить фото», и к Veilix для Android.</p>
 
 <h2>Что мы не делаем</h2>
 <ul>
@@ -92,31 +109,46 @@
 </ul>
 
 <h2>Сеть</h2>
-<p>Veilix не соединяется с интернетом. iOS-версия не делает сетевых запросов, а у Android-версии нет разрешения на доступ к сети, поэтому система её туда не пустит. Код Android-версии опубликован: это можно <a href="https://github.com/CattivoLe/Veilix">проверить</a>. Покупку Veilix Pro на iPhone и iPad проводит сам App Store, а не приложение.</p>
+<p>Veilix не соединяется с интернетом. iOS-версия не делает сетевых запросов, а у Android-версии нет разрешения на доступ к сети, поэтому система её туда не пустит. Код обеих версий опубликован: это можно <a href="https://github.com/CattivoLe/Veilix">проверить</a>. Покупку Veilix Pro на iPhone и iPad проводит сам App Store, а не приложение.</p>
 
 <h2>Сообщения, файлы и пароли</h2>
-<p>Текст, который вы прячете, прикреплённые файлы, фото и голосовые заметки, пароли и всё расшифрованное хранятся только в памяти, пока приложение открыто. На диск они не записываются; единственное исключение — запись голоса, о ней ниже. Расшифрованное фото показывается и голосовая заметка воспроизводится прямо из памяти. Если Veilix пробыл в фоне больше минуты, всё это стирается. В переключателе приложений экран Veilix скрыт.</p>
+<p>Текст, который вы прячете, прикреплённые файлы, фото и голосовые заметки, пароли и всё расшифрованное хранятся только в памяти, пока приложение открыто. На диск они не записываются, кроме двух случаев: пока идёт запись голоса и пока отправляется файл, который вы экспортируете. Об обоих сказано ниже. Расшифрованное фото показывается и голосовая заметка воспроизводится прямо из памяти. Если Veilix пробыл в фоне больше минуты, всё это стирается. В переключателе приложений экран Veilix скрыт.</p>
+
+<h2>Контакты</h2>
+<p>Пользоваться контактами необязательно. Два человека один раз сканируют коды друг друга и потом открывают картинки друг от друга без пароля. Это контакты внутри Veilix: адресную книгу телефона приложение не читает.</p>
+<ul>
+  <li><strong>Что хранится:</strong> имя, которое вы сами дали человеку, и два общих с ним ключа. Какое имя вы ему дали, он не узнает. Когда и как часто вы переписываетесь, Veilix не записывает.</li>
+  <li><strong>Где:</strong> только на этом устройстве, в зашифрованном виде: на iPhone и iPad в Связке ключей, на Android под ключом из Android Keystore. Контакты открываются по лицу, отпечатку или коду телефона и закрываются, как только вы выходите из Veilix. Проверку проводит система: Veilix узнаёт только, пройдена ли она, и не видит данных лица и отпечатка.</li>
+  <li><strong>В кодах</strong> только одноразовые открытые ключи и ничего о вас. Изображение с камеры нужно лишь для чтения кода и не сохраняется.</li>
+  <li><strong>Резервные копии:</strong> контакты в них не попадают и на новый телефон не переносятся. Если отключить блокировку экрана, они сотрутся.</li>
+  <li><strong>Защита от принуждения:</strong> можно задать пароль на контакты и пароль стирания. Сами пароли не хранятся. Для пароля стирания Veilix всегда держит проверочное значение, а если пароль не задан, оно состоит из случайных байт. Поэтому по нему не видно, есть ли такой пароль.</li>
+</ul>
 
 <h2>Что хранится на устройстве</h2>
 <ul>
   <li><strong>Настройки:</strong> размер картинки, последние размер и качество для вложенного фото, показывать ли напоминание «Отправляйте как файл», пройдено ли знакомство с приложением (на iPhone и iPad).</li>
-  <li><strong>Счётчик неверных паролей:</strong> сколько было ошибок, когда была последняя и до какого времени действует пауза. Чтобы счётчик относился к одной картинке, вместе с ним хранится её соль — 16 случайных байт из картинки. Ни картинка, ни пароль не сохраняются. Счётчик забывается через час без ошибок.</li>
-  <li><strong>Временные файлы:</strong> готовая картинка или ZIP лежат во временной папке приложения, пока вы их отправляете, и удаляются после этого или при следующем запуске. На Android снимок с камеры тоже попадает во временную папку приложения, которую система очищает сама.</li>
+  <li><strong>Счётчик неверных паролей:</strong> сколько было ошибок, когда была последняя и до какого времени действует пауза. Чтобы счётчик относился к одной картинке, вместе с ним хранится её соль — 16 случайных байт из картинки. Ни картинка, ни пароль не сохраняются. У пароля на контакты свой счётчик, с картинками он не связан. Счётчики забываются через час без ошибок.</li>
+  <li><strong>Просьба об оценке (iPhone и iPad):</strong> сколько раз вы отправили или прочитали картинку, со счётом только до трёх, и в какой версии приложение в последний раз просило оценку. Просьбу показывает App Store, вашего ответа Veilix не узнаёт.</li>
+  <li><strong>Временные файлы:</strong> готовая картинка или ZIP лежат во временной папке приложения, пока вы их отправляете, и удаляются после этого или при следующем запуске. Там же лежат рабочие копии фото, которые вы очищаете, пока открыт этот экран. На Android снимок с камеры тоже попадает во временную папку приложения, которую система очищает сама.</li>
   <li><strong>Запись голоса:</strong> пока вы записываете заметку, звук пишется во временный файл приложения. Когда запись остановлена, файл читается в память и сразу удаляется; если приложение закрылось посреди записи, остаток удаляется при следующем запуске или системой.</li>
 </ul>
-<p>На Android данные приложения исключены из облачного бэкапа и переноса на новое устройство. На iPhone и iPad настройки и счётчик попадают в резервную копию устройства, как настройки любого приложения. Сообщений и паролей среди них нет. Всё перечисленное удаляется вместе с приложением.</p>
+<p>На Android данные приложения исключены из облачного бэкапа и переноса на новое устройство. На iPhone и iPad в резервную копию устройства попадают только настройки, как у любого приложения; сообщений и паролей среди них нет. Счётчик неверных паролей не попадает в неё с версии 2.2, а в 2.0.1 и раньше попадал.</p>
+<p>Всё это удаляется вместе с приложением. Исключение на iPhone и iPad: защищённые записи в Связке ключей, в том числе контакты, система может сохранить и после удаления. Другим приложениям они недоступны, а если установить Veilix снова, он сотрёт их при первом запуске. Чтобы не осталось ничего, удалите контакты в Veilix до удаления приложения.</p>
 
 <h2>Фотографии и файлы</h2>
-<p>Veilix видит только те фото и файлы, которые вы выбрали сами в системном окне выбора. Доступа ко всей галерее приложение не просит. Готовая картинка сохраняется туда, куда вы укажете: на iPhone — через меню «Поделиться» или в «Файлы», на Android — в папку «Загрузки/Veilix».</p>
+<p>Veilix видит только те фото и файлы, которые вы выбрали сами в системном окне выбора. Видеть вашу галерею приложение не просит. Готовая картинка сохраняется туда, куда вы укажете: на iPhone — через меню «Поделиться» или в «Файлы», на Android — в папку «Загрузки/Veilix».</p>
 <p>Готовая картинка собирается заново из пикселей, поэтому в неё не переходят метаданные исходного фото: геопозиция, модель камеры, дата съёмки. Она получает нейтральное имя вроде <code>IMG_1234.png</code>. Фото, которое вы прячете внутрь, пересжимается в JPEG тоже без метаданных, а голосовая заметка упаковывается без даты записи.</p>
+<p><strong>Очистка фото перед отправкой</strong> читает, что выдаёт файл фото: место, дату, камеру и другое, показывает это вам и делает копию без этих данных. Всё происходит на устройстве, найденное не сохраняется, оригинал не меняется. Копию вы отправляете или сохраняете сами.</p>
 
 <h2>Разрешения</h2>
 <table>
   <tr><th>Разрешение</th><th>Зачем</th></tr>
-  <tr><td>Камера</td><td>Сделать снимок, в который вы спрячете сообщение. Запрашивается, только когда вы выбираете «Сделать снимок».</td></tr>
+  <tr><td>Камера</td><td>Сделать снимок, в который вы спрячете сообщение, и отсканировать код другого человека при обмене ключами. Запрашивается, только когда вы делаете что-то из этого.</td></tr>
   <tr><td>Микрофон</td><td>Записать голосовую заметку, которую вы спрячете в картинку. Запрашивается при первой записи и используется только пока идёт запись.</td></tr>
+  <tr><td>Face ID (iPhone и iPad)</td><td>Убедиться, что это вы, прежде чем открыть контакты.</td></tr>
+  <tr><td>Добавление в «Фото» (iPhone и iPad)</td><td>Сохранить в «Фото» очищенную копию или извлечённое изображение, когда вы об этом просите. Приложение может добавить снимок, но не видит те, что у вас есть.</td></tr>
 </table>
-<p>Других разрешений Veilix не запрашивает: ни геопозиции, ни контактов, ни сети.</p>
+<p>Других разрешений Veilix не запрашивает: ни геопозиции, ни адресной книги, ни сети.</p>
 
 <h2>Буфер обмена</h2>
 <p>Скопированные пароли и сообщения остаются на этом устройстве и удаляются из буфера через минуту. На iPhone и iPad они не передаются на другие устройства через универсальный буфер обмена, на Android помечаются как секретные и не показываются в предпросмотре.</p>
@@ -126,6 +158,8 @@
   <li><strong>Картинка или ZIP</strong>, которые вы экспортируете или отправляете через меню «Поделиться». Куда они уйдут, решаете вы.</li>
   <li><strong>Извлечённый файл</strong>, который вы сохраняете.</li>
   <li><strong>Текст</strong>, который вы копируете.</li>
+  <li><strong>Очищенная копия</strong> фото, которой вы делитесь.</li>
+  <li><strong>Приглашение:</strong> короткое сообщение со ссылкой <code>veilixlab.com/get</code>. Оно одинаковое для всех и ничего не говорит о вас и ваших контактах. Страница открывается в браузере того, кого вы пригласили. Наш сайт считает посещения без cookie и IP-адресов: записывает страницу, сайт, с которого пришёл посетитель, и случайный номер браузера, который меняется каждые 30 дней.</li>
 </ul>
 
 <h2>Покупки и загрузка</h2>
